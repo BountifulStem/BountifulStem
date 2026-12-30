@@ -1,0 +1,25 @@
+---
+layout: base.njk
+title: Authors
+permalink: /Authors.html
+description: The authors of the Bountiful STEM Educational Foundation website.
+eleventyExcludeFromCollections: true
+---
+{% set heroEyebrow = "About Us" %}
+{% set heroTitle = "Authors" %}
+{% set heroText = "The people who write and maintain this website." %}
+{% include "partials/page-hero.njk" %}
+
+<section class="section">
+  <div class="container team-grid">
+    {%- for person in collections.leadership %}
+    {%- if person.data.name == "Eric Decker" or person.data.name == "Seth Ogoe-Ayim" %}
+    <a class="team-card" href="{{ person.url }}">
+      <img src="{{ person.data.photo }}" alt="Portrait of {{ person.data.name }}" loading="lazy" width="384" height="388">
+      <h3>{{ person.data.name }}</h3>
+      <span>Read bio →</span>
+    </a>
+    {%- endif %}
+    {%- endfor %}
+  </div>
+</section>
