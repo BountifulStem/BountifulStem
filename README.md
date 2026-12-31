@@ -4,6 +4,10 @@ Static website for [bountifulstem.org](https://bountifulstem.org), built with [E
 
 Every push to `main` builds the site and publishes it automatically (see `.github/workflows/deploy.yml`).
 
+## Documentation
+
+Guides for the board, webmaster, blogger, marketing team and developers are in [`docs/`](docs/README.md), with the requirements, wireframes, diagrams, testing matrix, and setup, support and Cloudflare guides.
+
 ## Editing content
 
 Most content is plain Markdown. You can edit files directly on github.com and the site republishes within a minute or two.
@@ -36,11 +40,12 @@ excerpt: "One or two sentences shown on the News & Stories cards."
 
 Story text in Markdown. Put photos in `src/images/2027/01/` and reference them:
 
-![](/images/2027/01/photo-1.jpg)
-![](/images/2027/01/photo-2.jpg)
+![What the first photo shows](/images/2027/01/photo-1.jpg)
+
+![What the second photo shows](/images/2027/01/photo-2.jpg)
 ```
 
-Consecutive photos are shown as a grid automatically. Keep photos under ~500 KB (1600–1920 px wide is plenty).
+Two or more photos in a row, with an empty line between them, are shown as a grid. Keep photos under ~500 KB (1600–1920 px wide is plenty).
 
 ### Add an event
 
@@ -53,7 +58,7 @@ Create `src/event/my-event.md` with `title`, `start`/`end` (`"2027-03-01 09:00:0
 
 ## Run locally
 
-Requires Node.js 18+.
+Requires Node.js 22 or newer.
 
 ```sh
 npm install
@@ -68,7 +73,7 @@ While the review changes are being checked, the deploy publishes two versions:
 - **Site root**: the site exactly as first migrated from WordPress, built from the git tag `original`.
 - **`/new/`**: the current code on `main`, with the review fixes applied.
 
-To compare what changed, see [`original...main`](https://github.com/edecker954/BountifulStem/compare/original...main). To publish the improved version at the root, remove the "Build original version" step in `.github/workflows/deploy.yml` and build `main` to `_site` with the prefix `base_path + "/"`.
+To compare what changed, see [`original...main`](https://github.com/BountifulStem/bountifulstem/compare/original...main). To publish the improved version at the root, remove the "Build original version" step in `.github/workflows/deploy.yml` and build `main` to `_site` with the prefix `base_path + "/"`.
 
 ## Hosting and domain
 

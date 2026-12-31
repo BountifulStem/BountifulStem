@@ -1,0 +1,67 @@
+# User flows
+
+Version 1.0, 2026-12-31. For the board, marketing, designers, testers and developers.
+
+A user flow shows the steps a person takes to finish a task. **Dark blue** is the start, **pale blue** is a step, **yellow** is a decision, **green** is a good result, and **orange** needs attention.
+
+## 1. Make a donation
+
+**Who:** A supporter who wants to give.  
+**Good result:** A recorded gift and a receipt.
+
+![Flow: Make a donation](images/diagrams/flow-1-donor.png)
+
+- The Donate button must be visible on every screen size.
+- If the form does not load, the visitor needs another way to reach the team. The site shows the email address in the footer.
+- Payment problems happen inside Donorbox, so support starts in the Donorbox account.
+
+## 2. Contact the foundation or propose a partnership
+
+**Who:** Anyone with a question or an offer.  
+**Good result:** A message in the info@bountifulstem.org inbox and a reply.
+
+![Flow: Contact the foundation or propose a partnership](images/diagrams/flow-2-contact-partner.png)
+
+- The first message after setup triggers an activation email from FormSubmit. Until someone presses its link, messages are not delivered.
+- FormSubmit may show a robot check before returning the visitor to the site.
+- The thank-you message only shows that the form was submitted. It does not prove that the email arrived.
+
+## 3. Learn about programs, news and events
+
+**Who:** Families, teachers, students and supporters.  
+**Good result:** The visitor finds the right page and takes a next step.
+
+![Flow: Learn about programs, news and events](images/diagrams/flow-3-explore.png)
+
+- Program pages carry a support box with Donate and Partner with us.
+- Every page ends with Contact us and Donate.
+
+## 4. Publish a story
+
+**Who:** The blogger, with a reviewer.  
+**Good result:** A correct story on the live site.
+
+![Flow: Publish a story](images/diagrams/flow-4-publish-story.png)
+
+- Nothing is public until the reviewer merges. The draft can still be seen on GitHub, because the repository is public.
+- If the build fails, visitors keep seeing the previous version.
+
+## 5. Handle a problem
+
+**Who:** The webmaster.  
+**Good result:** Service restored and the cause recorded.
+
+![Flow: Handle a problem](images/diagrams/flow-5-incident.png)
+
+- Donations and full outages come first.
+- Undo a recent change before looking for a deeper fix.
+
+## How the flows connect to testing
+
+| Flow | Requirements | Test sheet |
+|-------------------------|-----------------------------|------------------------------------|
+| 1. Donate | FR-01, FR-09 | Forms and donations |
+| 2. Contact or partner | FR-10 | Forms and donations |
+| 3. Explore | FR-02, FR-06, FR-07, FR-08 | Functional |
+| 4. Publish a story | FR-16, FR-17, CR-01, CR-02 | Functional, Content review |
+| 5. Handle a problem | NFR-08 | Cloudflare move, Repeat checks |
