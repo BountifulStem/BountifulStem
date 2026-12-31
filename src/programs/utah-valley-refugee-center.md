@@ -1,21 +1,21 @@
 ---
-title: "Utah Valley Refugee Center"
+title: "Utah Valley Refugees"
 date: "2026-07-23"
 permalink: "/utah-valley-refugee-center/"
 region: "United States"
 image: "/images/2026/10/Blog-B-1.jpg"
-excerpt: "In partnership with the Utah Valley Refugees, BSTEM delivers STEM enrichment programs that empower refugee and immigrant youth through robotics, coding, AI, engineering, and computer…"
+excerpt: "With Utah Valley Refugees, Bountiful STEM delivers STEM enrichment programs in robotics, coding, AI, engineering, and computer science for refugee and immigrant youth."
 ---
 
-In partnership with the **Utah Valley Refugees**, **BSTEM** delivers STEM enrichment programs that empower refugee and immigrant youth through robotics, coding, AI, engineering, and computer science education.
+With **Utah Valley Refugees**, Bountiful STEM delivers STEM enrichment programs in robotics, coding, artificial intelligence (AI), engineering, and computer science for refugee and immigrant youth.
 
-![](/images/2026/10/Blog-B-2.jpg)
+![A student programs a VEX robot on a laptop, surrounded by robotics kits](/images/2026/10/Blog-B-2.jpg)
 
-![](/images/2026/10/Blog-B-3.jpg)
+![Students code on laptops around a long conference table](/images/2026/10/Blog-B-3.jpg)
 
-![](/images/2026/10/Blog-B-4.jpg)
+![Students test robots on a practice field in a meeting room](/images/2026/10/Blog-B-4.jpg)
 
-![](/images/2026/10/Blog-B-5.jpg)
+![Students pose with a robot in a meeting room](/images/2026/10/Blog-B-5.jpg)
 
 These programs help students:
 
@@ -25,4 +25,4 @@ These programs help students:
 -   Develop digital workforce skills
 -   Discover future STEM career pathways
 
-Many participants are experiencing robotics and coding for the very first time.
+For many participants, it is their first time building a robot or writing code.

@@ -9,14 +9,10 @@ image: "/images/2025/07/Eve-2.jpeg"
 permalink: "/event/global-stem-computing-education-summit-2023/"
 ---
 
-Calling all educators and stakeholders to attend Bountiful Technologies Ltd- Ghana 2023 Global STEM & Computing Education Summit in Accra, Ghana in collaboration with Pentecost University at the Pentecost University Campus.
+Bountiful Technologies Ltd, in collaboration with Pentecost University, hosted the Ghana 2023 Global STEM & Computing Education Summit at the Pentecost University campus in Accra, Ghana.
 
-Theme: ” Rethink the State of STEM & Computing Education in Ghana to create a STEM Ecosystem.”
+**Theme:** “Rethink the State of STEM & Computing Education in Ghana to Create a STEM Ecosystem.”
 
-The Ghana 2023 Global STEM & Computing Education Summit will provide access to premiere internal and external resources, tools, and expertise from Ghana and abroad that align with Ghana’s Strategic Education Plan, the Ministry of Education common cores STEM/Next Generation Science Standards, and much more for schools, communities, and the industry!
+The summit gave schools, communities, and industry access to resources, tools, and expertise from Ghana and abroad, aligned with Ghana’s Education Strategic Plan, the Ministry of Education’s common core curriculum, the Next Generation Science Standards, and more.
 
-The three-day summit will convene leaders and educators from Blekinge Institute of Technology(BTH- Sweden) VEX Robotics-USA, Project Lead The Way (PLTW), USA, TECH Interactive, BlockCAD, Virginia Tech Innovation Campus, USA, Pentecost University, Ghana, the University of Cape Coast and Bountiful Technologies LTD, Bountiful STEM Educational Foundation, Ministry of Education, Ghana, Ghana Education Services, National Teaching Council (NTC), Technical and Vocational Education Service, to share trends, best practices, curriculum and opportunities to make STEM AND COMPUTING education a reality for all learners in Ghana.
-
-[REGISTER NOW](https://forms.gle/Hi6mVxxATi9j3Caj9)
-
-[EVENT OVRVIEW](https://globalstemeducationsummit.rsvpify.com/rsvp-page-preview/406214?signature=7a8881234d7bbc27d13ec81e98c2df0a563305517f54317e9381eba8eb8664b8&securityToken=wljxe9rGaT6dvFa6Il39UGG9cHBRNUIH)
+Over three days, the summit brought together leaders and educators from Blekinge Institute of Technology (BTH, Sweden), VEX Robotics (USA), Project Lead The Way (PLTW, USA), The Tech Interactive, BlocksCAD, Virginia Tech Innovation Campus (USA), Pentecost University, the University of Cape Coast, Bountiful Technologies Ltd, Bountiful STEM Educational Foundation, the Ministry of Education, Ghana Education Service, the National Teaching Council (NTC), and the Ghana TVET Service. Participants shared trends, best practices, curricula, and opportunities to make STEM and computing education a reality for all learners in Ghana.

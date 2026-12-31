@@ -35,7 +35,7 @@ Donations made through our website are intended to support the Foundation’s ed
 
 Donors are responsible for ensuring that payment information is accurate and that they are authorized to make the payment. Payments may be processed through third-party payment service providers and may be subject to their terms and conditions.
 
-Please review our Donation Policy and Refund and Returns Policy before making a contribution.
+Please review our [Donation Policy](/donation-policy/) before making a contribution.
 
 ## 5\. Educational Programs and Activities
 
@@ -81,4 +81,4 @@ These Terms & Conditions shall be interpreted in accordance with the applicable 
 
 ## 12\. Contact Us
 
-For questions concerning these Terms & Conditions, please contact Bountiful STEM Educational Foundation through the contact information provided on our website.
+For questions concerning these Terms & Conditions, please contact Bountiful STEM Educational Foundation at [info@bountifulstem.org](mailto:info@bountifulstem.org) or through our [contact page](/contact/).

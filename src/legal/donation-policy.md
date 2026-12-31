@@ -54,7 +54,7 @@ Donations are generally considered voluntary contributions and are non-refundabl
 
 Requests involving duplicate payments, accidental contributions, unauthorized transactions, or payment errors may be reviewed on a case-by-case basis.
 
-Any approved refund will be handled in accordance with our Refund and Returns Policy, applicable law, and relevant payment-provider requirements.
+Any approved refund will be handled in accordance with applicable law and the requirements of the payment provider.
 
 ## 7\. Donor Privacy
 
@@ -88,6 +88,6 @@ We may update this Donation Policy to reflect changes in our programs, fundraisi
 
 ## 12\. Contact Us
 
-If you have questions about donations, fundraising campaigns, payment confirmations, or the use of contributions, please contact Bountiful STEM Educational Foundation through the contact details provided on our website.
+If you have questions about donations, fundraising campaigns, payment confirmations, or the use of contributions, please contact Bountiful STEM Educational Foundation at [info@bountifulstem.org](mailto:info@bountifulstem.org) or through our [contact page](/contact/).
 
 Thank you for supporting STEM education and helping us create opportunities for learners and communities.

@@ -61,4 +61,4 @@ We may update this Cookie Policy from time to time to reflect changes in our web
 
 ## 8\. Contact Us
 
-If you have questions about this Cookie Policy, please contact Bountiful STEM Educational Foundation through the contact details provided on our website.
+If you have questions about this Cookie Policy, please contact Bountiful STEM Educational Foundation at [info@bountifulstem.org](mailto:info@bountifulstem.org) or through our [contact page](/contact/).

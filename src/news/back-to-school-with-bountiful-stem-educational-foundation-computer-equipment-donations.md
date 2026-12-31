@@ -1,17 +1,17 @@
 ---
-title: "Back To School With Bountiful Stem Educational Foundation Computer Equipment Donations"
+title: "Back to School with Bountiful STEM Educational Foundation Computer Donations"
 date: "2024-01-24"
 permalink: "/back-to-school-with-bountiful-stem-educational-foundation-computer-equipment-donations/"
 image: "/images/2025/05/B_H.jpeg"
-excerpt: "Bountiful STEM Educational Foundation (BSEF), we recognize the significant challenges many students and teachers face in accessing essential learning resources and teaching materials."
+excerpt: "As students return to school, we are donating more than 20 desktop computers to basic schools in the Central Region, with more donations planned for the Eastern, Volta, and Northern Regions."
 ---
 
-As schools across Ghana and Africa welcome students back, excitement fills the air with the promise of new beginnings. However, at Bountiful STEM Educational Foundation (BSEF), we recognize the significant challenges many students and teachers face in accessing essential learning resources and teaching materials.
+As schools across Ghana welcome students back, the new term brings the promise of new beginnings. At Bountiful STEM Educational Foundation (BSEF), we also know how hard it can be for many students and teachers to get the learning resources and teaching materials they need.
 
-Access to digital tools remains a critical issue, particularly for schools serving historically underrepresented or underserved communities. According to *The New York Times*, the global academic performance of 9-year-olds in math and reading has regressed to levels from two decades ago. This alarming trend underscores the urgent need for supplemental educational experiences to keep young learners on track.
+Access to digital tools remains a challenge, especially for schools serving historically underserved communities. In the United States, national test scores for 9-year-olds in math and reading fell in 2022 to levels last seen about two decades ago, as *The New York Times* reported. Learning losses like these show why extra learning opportunities matter for keeping young learners on track, in Ghana as everywhere.
 
-Our free co-curricular programs—including after-school STEM educational robotics, coding, and reading remedial classes—aim to bridge this gap. By offering K-12 students a supportive environment to cultivate intellectual curiosity and explore computer science in a fun and engaging way, we’re helping to address the inequities exacerbated by the pandemic.
+Our free co-curricular programs, including after-school robotics, coding, and reading support classes, aim to close this gap. By giving students a supportive place to build their curiosity and explore computer science in a fun, engaging way, we are helping to address inequities that the pandemic made worse.
 
-We’re thrilled to announce that BSEF will be donating over 20 desktop computers and accessories to basic schools in the Swedru School District of the Central Region. Additionally, schools in three underserved districts—the Eastern, Volta, and Northern Regions—will benefit from our *Back to School* computer equipment donations.
+We are pleased to announce that BSEF is donating more than 20 desktop computers and accessories to basic schools in Swedru, in the Central Region. Schools in underserved districts in the Eastern, Volta, and Northern Regions will also benefit from our Back to School computer donations.
 
-This initiative would not be possible without the generous contributions of our donors and partners. We extend our heartfelt gratitude to Jim Laudie, Selina Appiah, Eric Decker, Curt Allen, Andy Hiatt, Utah Tech University, and our dedicated volunteers. Together, we’re shaping a brighter future for education in Ghana and beyond.
+This work is possible thanks to the generosity of our donors and partners. We are grateful to Jim Laudie, Selina Appiah, Eric Decker, Curt Allen, Andy Hiatt, Utah Tech University, and our dedicated volunteers. Together, we are building a brighter future for education in Ghana and beyond.

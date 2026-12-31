@@ -4,33 +4,35 @@ date: "2026-07-23"
 permalink: "/timpanogos-elementary-school/"
 region: "United States"
 image: "/images/2026/10/blog-A-1.jpg"
-excerpt: "Working alongside Provo City School District, BSEF provides Summer STEM Camps and After-School STEM Programs that inspire elementary students through engaging, hands-on learning. Students explore:…"
+excerpt: "At Timpanogos Elementary School in Provo, Bountiful STEM runs summer STEM camps and after-school STEM programs with Provo City School District."
 ---
 
-Working alongside **Provo City School District**, BSEF provides Summer STEM Camps and After-School STEM Programs that inspire elementary students through engaging, hands-on learning.
+At **Timpanogos Elementary School** in Provo, Bountiful STEM works with **Provo City School District** to run summer STEM camps and after-school STEM programs that engage elementary students through hands-on learning.
 
 Students explore:
 
 -   Robotics
 -   Coding
--   Artificial Intelligence
--   Engineering Design
--   Computer Science
+-   Artificial intelligence
+-   Engineering design
+-   Computer science
 -   Electronics
--   Computational Thinking
+-   Computational thinking
 
 By making STEM exciting and accessible, we nurture curiosity and confidence while helping students become lifelong learners.
 
-![](/images/2026/10/blog-a-2.jpg)
+Read the [2025 Timpanogos Elementary School STEM Summer Camp Report](/resource-center/) for results and highlights.
 
-![](/images/2026/10/Blog-B-3.jpg)
+![Students working on laptops in a classroom while instructors help](/images/2026/10/blog-a-2.jpg)
 
-![](/images/2026/10/Blog-A-4.jpg)
+![Students code on laptops around a long conference table](/images/2026/10/Blog-B-3.jpg)
 
-![](/images/2026/10/Blog-A-5.jpg)
+![An instructor helps students assemble a VEX robot in an elementary classroom](/images/2026/10/Blog-A-4.jpg)
 
-![](/images/2026/10/Blog-A-6.jpg)
+![Students drive their robots on a VEX IQ field while classmates watch](/images/2026/10/Blog-A-5.jpg)
 
-![](/images/2026/10/Blog-A-7.jpg)
+![Camp participants and instructors pose together in a classroom](/images/2026/10/Blog-A-6.jpg)
 
-![](/images/2026/10/Blog-A-8.jpg)
+![Students hold up their camp certificates with instructors](/images/2026/10/Blog-A-7.jpg)
+
+![Students drive their robots on a VEX IQ field while classmates watch](/images/2026/10/Blog-A-8.jpg)
