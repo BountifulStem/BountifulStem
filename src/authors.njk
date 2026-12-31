@@ -13,7 +13,7 @@ eleventyExcludeFromCollections: true
 <section class="section">
   <div class="container team-grid">
     {%- for person in collections.leadership %}
-    {%- if person.data.name == "Eric Decker" or person.data.name == "Seth Ogoe-Ayim" %}
+    {%- if person.data.name == "Eric Decker" or person.data.name == "Seth Ogoe Ayim" %}
     <a class="team-card" href="{{ person.url }}">
       <img src="{{ person.data.photo }}" alt="Portrait of {{ person.data.name }}" loading="lazy" width="384" height="388">
       <h3>{{ person.data.name }}</h3>

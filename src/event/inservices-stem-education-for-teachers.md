@@ -7,8 +7,4 @@ image: "/images/2025/07/Eve-1.jpeg"
 permalink: "/event/inservices-stem-education-for-teachers/"
 ---
 
-In-service STEM education for teachers in Atiwa East.
-
-We look forward to helping the teachers of Atiwa East in the Eastern Region of Ghana get trained and updated on STEM education.
-
-Your support and donations are needed to help us accomplish this.
+An in-service STEM education workshop for teachers in the Atiwa East District of the Eastern Region of Ghana, helping teachers update their skills and bring hands-on STEM learning into their classrooms.

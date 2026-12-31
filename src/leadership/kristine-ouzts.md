@@ -7,8 +7,8 @@ permalink: "/kristine-ouzts/"
 
 ### Professional Background
 
-Kristine Ouzts had two careers prior to retiring. She began in commercial banking and finance where she managed a portfolio of business relationships, providing financing and treasury management services. After 20 years, she transitioned into her second career in higher education where she was business faculty and developed curriculum in entrepreneurship. She served as the faculty advisor for the student entrepreneur organization and for 9 years mentored university students participating in an entrepreneur development program.
+Kristine Ouzts had two careers before retiring. She began in commercial banking and finance, where she managed a portfolio of business relationships and provided financing and treasury management services. After 20 years, she moved into higher education as business faculty and developed curriculum in entrepreneurship. She served as faculty advisor to the student entrepreneur organization and, for nine years, mentored university students in an entrepreneur development program.
 
 ### Passion for Bountiful STEM
 
-Kristine is dedicated to the Bountiful STEM programs with life-changing, educational experiences for underserved students in the U.S. and Africa. She is a life-long believer that technology benefits us personally, in business and society. She knows that hands-on experience with equipment and mentors impacts opportunity for students. She is focused on developing and expanding programs that help people develop meaningful careers, bringing economic benefit to themselves and their communities.
+Kristine is dedicated to Bountiful STEM’s programs because they give underserved students in the U.S. and Africa life-changing educational experiences. She is a lifelong believer that technology benefits us personally, in business, and in society, and she knows that hands-on experience with equipment and mentors opens doors for students. She is focused on developing and expanding programs that help young people build meaningful careers, bringing economic benefit to themselves and their communities.
