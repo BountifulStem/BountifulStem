@@ -30,11 +30,12 @@ Version 1.1, 2027-01-01. Start with the guide for your role.
 | [Marketing and social media guide](training/marketing-social-media-guide.md) | Training | [Word](word/marketing-social-media-guide.docx) |
 | [Blogger guide](training/blogger-guide.md) | Training | [Word](word/blogger-guide.docx) |
 
-Editable diagram files are in [images/diagrams](images/diagrams), and ready-to-copy Cloudflare settings are in [cloudflare-files](cloudflare-files).
+Editable diagram files are in [images/diagrams](images/diagrams), and the Cloudflare settings are in `cloudflare.config.ts` in the top folder.
 
 ## What changed in version 1.1
 
-- LinkedIn added to the footer.
+- LinkedIn added to the footer, and to the leaders whose profiles are known.
+- The repository is prepared for Cloudflare. Nothing has been deployed there.
 - New Photo Gallery page, with 39 photos already published on the site.
 - New Curriculum & Assessment Research page, which now holds RoboPath. Each publication gets its own page and citation.
 - More partners on Home and Partners. Four new logos came from the partners' own websites. Three partners show by name until a logo is supplied.

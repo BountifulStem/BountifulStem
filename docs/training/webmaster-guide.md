@@ -192,6 +192,7 @@ The introduction to each group, and the note shown when a group is empty, are in
 name: "Full Name"
 photo: "/images/2027/01/full-name.jpg"
 order: 9
+linkedin: "https://www.linkedin.com/in/their-profile/"
 description: "One sentence for search results, about 150 characters."
 permalink: "/full-name/"
 ---
@@ -199,7 +200,7 @@ permalink: "/full-name/"
 Biography.
 ```
 
-`order` sets the position. If there is no biography yet, use `permalink: false`. The person then appears without a link. When someone leaves, delete the file and redirect the old address to `/our-leadership/`.
+`order` sets the position. `linkedin` is optional: leave the line out if there is no profile, or if you are not sure it is the right person. If there is no biography yet, use `permalink: false`. The person then appears without a link. When someone leaves, delete the file and redirect the old address to `/our-leadership/`.
 
 **Policies:** change only with approval, and update the `updated` date.
 

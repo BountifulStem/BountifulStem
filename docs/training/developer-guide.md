@@ -28,8 +28,10 @@ Version 1.1, 2027-01-01. For developers who know HTML, CSS, JavaScript and Git.
 
 ```text
 eleventy.config.js        Plugins, collections, filters, photo grid
+cloudflare.config.ts      Settings for the planned Cloudflare hosting
 src/
   *.njk                   Designed pages
+  cloudflare-*.njk        Redirects and security headers, used only by Cloudflare
   _data/site.json         Menu, contacts, services, partners, documents
   _data/gallery.json      Photo gallery groups and photos
   _data/researchKinds.json  Groups on the research page

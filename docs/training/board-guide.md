@@ -11,8 +11,8 @@ Version 1.1, 2027-01-01. No technical knowledge needed. Reading time is about 15
 | Website | Rebuilt from WordPress. The current version is published for review |
 | Where to see it | [bountifulstem.github.io/BountifulStem/new/](https://bountifulstem.github.io/BountifulStem/new/) |
 | Main domain | bountifulstem.org has not been moved to the new site |
-| Hosting | GitHub Pages now. A move to Cloudflare is proposed, not started |
-| Testing | 133 tests planned. 79 passed, 4 found a problem and 50 have not been run |
+| Hosting | GitHub Pages now. A move to Cloudflare is prepared, not started |
+| Testing | 134 tests planned. 80 passed, 4 found a problem and 50 have not been run |
 | Not tested | A real donation, real form delivery, and most real phones and browsers |
 
 **New since the last version:** a LinkedIn link, a photo gallery, more partners, a page for expeditions, a page for curriculum and research, and a [security architecture](../09-security-architecture.md) document.
@@ -95,7 +95,7 @@ Comments are public. Send private concerns by email.
 | Home and Partners | Has each of the 11 partners agreed to its name and logo being shown? |
 | Humanitarian Expeditions | Does the board agree to the plans, the standards and the wording on Liberia? Has a health professional read it? |
 | Every page footer | Is the LinkedIn link the foundation's official page? |
-| Our Leadership | Are names, roles and photos current? One person has no biography page |
+| Our Leadership | Are names, roles and photos current? Thomas Campbell has no biography page or photo. |
 | Authors | A page at `/Authors.html` is published but not linked. Should it stay? |
 | Donation, cookie and terms pages | Do they match how the foundation works today? |
 | Curriculum & Assessment Research | Does the board agree to the six research standards? Are the RoboPath and reading pilot details right? |

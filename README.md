@@ -80,6 +80,8 @@ To compare what changed, see [`original...main`](https://github.com/BountifulSte
 
 ## Hosting and domain
 
+The recommended route for `bountifulstem.org` is Cloudflare. See the [deployment guide](docs/07-cloudflare-deployment-guide.md). The steps below are the GitHub Pages alternative. Use one or the other, not both.
+
 1. In the GitHub repo: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 2. The site is first published at `https://<owner>.github.io/BountifulStem/`. Links work there automatically: the workflow sets the path prefix from the Pages configuration.
 3. To move `bountifulstem.org` off WordPress:
