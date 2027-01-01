@@ -86,6 +86,26 @@ A user flow shows the steps a person takes to finish a task. **Dark blue** is th
 - The form is not an application or a booking. Never ask for medical details through it.
 - If a message suggests someone is at risk, tell the executive director the same day.
 
+## 9. Find curriculum or research
+
+**Who:** Teachers, students, families, schools and researchers.  
+**Good result:** The person opens RoboPath, or finds work they can read and cite.
+
+![Flow: Find curriculum or research](images/diagrams/flow-9-find-research.png)
+
+- RoboPath needs an account. The page says so before the visitor leaves the site.
+- An empty group says that nothing is published yet, so nobody searches for work that does not exist.
+
+## 10. Publish curriculum or research
+
+**Who:** The author, a reviewer and the webmaster.  
+**Good result:** The work is public, easy to cite and safe for students.
+
+![Flow: Publish curriculum or research](images/diagrams/flow-10-publish-research.png)
+
+- Nothing that could identify a student may be published, in the PDF or on the page.
+- If a journal has published the work, check its rules before sharing a copy. Link to the journal when in doubt.
+
 ## How the flows connect to testing
 
 | Flow | Requirements | Test sheet |
@@ -98,3 +118,5 @@ A user flow shows the steps a person takes to finish a task. **Dark blue** is th
 | 6. Browse the gallery | FR-20, CR-02 | Functional, Accessibility, Content review |
 | 7. Add a partner | FR-21, CR-04 | Functional, Content review |
 | 8. Register interest | FR-22, CR-01 | Functional, Content review |
+| 9. Find research | FR-23 | Functional |
+| 10. Publish research | FR-23, FR-17, CR-01 | Functional, Content review |

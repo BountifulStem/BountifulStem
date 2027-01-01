@@ -15,6 +15,7 @@ Social posts get attention. The website gives the full story and a place to act.
 | Program awareness | The program page, such as `/ghana/` | Read, then donate |
 | Results | A story in News & Stories | Read and share |
 | Showing our work | `/photo-gallery/`, or one group such as `/photo-gallery/#girl-powered` | Look, then visit the program |
+| Teachers and researchers | `/curriculum-assessment-research/` | Open RoboPath, or read a report |
 | Attendance | The event page | Register, if a link is given |
 | Trust | `/governance-transparency/` or `/resource-center/` | Check documents |
 

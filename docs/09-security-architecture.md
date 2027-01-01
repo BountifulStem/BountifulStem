@@ -31,6 +31,7 @@ A trust zone is an area with its own rules about who may do what. Data is checke
 | Donations and donor records | Donorbox | Money and personal data | Critical |
 | Photos of children | Website and GitHub | Safety and consent | High |
 | Messages from the forms | FormSubmit and info@ mailbox | Names, contact details, private matters | High |
+| Research data about students | Must stay off the website, GitHub and public Google Drive folders | Privacy of children | High |
 | Publishing access | GitHub | Someone could change what the public sees | High |
 | Public pages | Web host | Trust in the foundation | Medium |
 
@@ -41,6 +42,7 @@ A trust zone is an area with its own rules about who may do what. Data is checke
 | Donate | Name, email, card | Visitor to Donorbox, inside its own frame | No |
 | Send a form | Name, email, phone, message | Visitor to FormSubmit, then the info@ mailbox | No |
 | Register interest in an expedition | Name, email, phone, country of interest. The form asks people not to send medical details | Visitor to FormSubmit, then the info@ mailbox | No |
+| Open RoboPath | School email and password, typed on the RoboPath site | Visitor to RoboPath, a separate platform with its own privacy page | No |
 | Open a document | Technical details such as IP address | Visitor to Google Drive | No |
 | Play a video | Technical details, possibly cookies | Visitor to YouTube, only after a click | No |
 | Press a social icon | Technical details | Visitor to that network, only after a click | No |
@@ -76,6 +78,7 @@ The photo viewer adds no outside code. It shows descriptions as plain text, so t
 | 5 | Build tools need regular updates. The last 8 high-severity findings were cleared on 2027-01-01 (DEF-08) | Run `npm audit` every three months, and `npm audit fix` on a branch | Developer | Low |
 | 6 | No security headers | They are ready in `cloudflare-files`. GitHub Pages cannot send them | Developer, with the Cloudflare move | Medium |
 | 7 | No content security policy | Start in report-only mode after the move | Developer | Low |
+| 8 | No written rule for consent and storage of student data in research | Agree one before collecting data. Ask for legal or ethics advice where the law requires it | Board and research lead | High, before any new study |
 
 The tools in number 5 build the site. They are not sent to visitors.
 

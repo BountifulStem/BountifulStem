@@ -135,7 +135,7 @@ On 2027-01-01 the steps below cleared 8 high-severity findings, and the built si
    npm audit fix
    ```
 
-3. Build, and check that about 62 pages are created.
+3. Build, and check that about 64 pages are created.
 4. Check Home, a story, a program, Events and Donate.
 5. Merge after review. Do not use `npm audit fix --force` without a developer, because it can install versions that break the build.
 
@@ -146,7 +146,7 @@ On 2027-01-01 the steps below cleared 8 high-severity findings, and the built si
 | Site source and photos | GitHub, and every computer with a clone | Every three months, download a ZIP: **Code**, **Download ZIP** |
 | Donor records | Donorbox | Export on the schedule the board sets. Store privately |
 | Messages | info@ mailbox | Covered by the mail service |
-| Resource Center PDFs | Google Drive | Keep originals in a foundation-owned folder |
+| Document and research PDFs | Google Drive | Keep originals in a foundation-owned folder |
 | DNS records | DNS provider | Export after each change |
 | WordPress | Old host | Keep a full backup before cancelling |
 

@@ -20,7 +20,7 @@ Version 1.1, 2027-01-01. For developers who know HTML, CSS, JavaScript and Git.
 | Script | One small file, no framework or bundler |
 | Photos | `eleventy-img` transform: WebP plus the original format, widths 400, 640, 800, 1200 and 1920 |
 | Fonts | Inter and Roboto Slab, served from the site |
-| Output | 62 HTML files in `_site/`, about 40 MB, mostly resized photos |
+| Output | 64 HTML files in `_site/`, about 40 MB, mostly resized photos |
 | Tests | No automated tests in the repository. The testing matrix records checks |
 | Backend | None |
 
@@ -32,11 +32,12 @@ src/
   *.njk                   Designed pages
   _data/site.json         Menu, contacts, services, partners, documents
   _data/gallery.json      Photo gallery groups and photos
+  _data/researchKinds.json  Groups on the research page
   _data/redirects.json    Old address to new address
   _data/build.js          Build-time values such as the year
-  _includes/layouts/      base, page, post, program, event, bio
+  _includes/layouts/      base, page, post, program, event, bio, research
   _includes/partials/     Header, footer, hero, cards, forms
-  news|programs|event|leadership|legal/*.md
+  news|programs|event|leadership|legal|research/*.md
   assets/css|js|fonts
   images/YYYY/MM/
 ```
@@ -60,6 +61,8 @@ Each content folder except `legal` has a `*.11tydata` file that sets its layout.
 | `collections.programs` | All programs |
 | `collections.leadership` | By `order` |
 | `collections.events` | Latest start first |
+| `collections.research`, `ofKind`, `withPdf` | Research items, newest year first. The collection stops the build on a wrong `kind` or a missing field |
+| `headingOrder` | Raises `###` headings one level when an article has no `##`, so no level is skipped |
 | `readableDate`, `isoDate`, `eventTime` | Dates. Times are treated as UTC only to stop them shifting. They display as written |
 | `isUpcoming` | Compares the event **start** with the build time |
 | `navActive`, `head`, `youtubeId`, `readingTime` | Menu state, first items, video ID, minutes to read |
@@ -132,7 +135,7 @@ The full menu appears at 1201 pixels. The header is tight there, and the Donate 
 
 - Keep it small, with no dependencies unless there is a strong reason.
 - Read the page state from ARIA attributes, as the menu does.
-- Content and forms must work without JavaScript. The phone menu does not yet. See DEF-06.
+- Content, forms and the menu must work without JavaScript. `no-js.css` shows the phone menu in full when scripts are off.
 - `_next` in forms is rewritten in the browser so that visitors return to the address they came from.
 
 ### Links and prefixes
@@ -161,7 +164,7 @@ The full menu appears at 1201 pixels. The header is tight there, and the Donate 
 
 ### Performance
 
-- [ ] Less than 500 KB of our own files for each page on a phone. Home (758 KB) and Photo Gallery (738 KB) are above this (DEF-15)
+- [ ] Less than 500 KB of our own files for each page on a phone. Home (765 KB) and Photo Gallery (738 KB) are above this (DEF-15)
 - [ ] No new font files or libraries without a reason
 - [ ] Outside embeds load late or after a click
 

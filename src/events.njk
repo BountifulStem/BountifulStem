@@ -16,7 +16,7 @@ description: Upcoming and past events from Bountiful STEM Educational Foundation
     {% if upcoming.length %}
     <div class="event-list">{% for e in upcoming | reverse %}{% include "partials/event-item.njk" %}{% endfor %}</div>
     {% else %}
-    <p class="empty-note">There are no upcoming events right now. Follow us on <a href="https://web.facebook.com/BStemEdu.foundation/" rel="noopener">Facebook</a> or check back soon.</p>
+    <p class="empty-note">There are no upcoming events right now. Follow us on <a href="https://web.facebook.com/BStemEdu.foundation/" rel="noopener" target="_blank">Facebook</a> or check back soon.</p>
     {% endif %}
     {% if past.length %}
     <h2 style="margin-top:64px">Past events</h2>

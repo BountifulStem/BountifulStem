@@ -1,0 +1,9 @@
+/* Loaded only when JavaScript is off: show the phone menu in full, because its button cannot work. */
+@media (max-width: 1200px) {
+  .nav-toggle { display: none; }
+  .site-header, .site-nav { position: static; }
+  .header-inner { height: auto; flex-wrap: wrap; padding-block: 12px; }
+  .site-nav { display: flex; width: 100%; padding: 8px 0; overflow: visible; }
+  .subnav, .has-children:hover .subnav, .has-children:focus-within .subnav { display: block; }
+  .sub-toggle svg { display: none; }
+}

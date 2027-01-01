@@ -12,7 +12,7 @@ layout: base.njk
   {% if image %}<div class="container container-wide article-image"><img src="{{ image }}" alt="" fetchpriority="high" loading="eager" sizes="(min-width: 1200px) 1200px, 100vw"></div>{% endif %}
   <div class="section section-flush-top">
     <div class="container container-narrow prose">
-      {{ content | safe }}
+      {{ content | headingOrder | safe }}
     </div>
   </div>
   {% set prev = collections.news | getPreviousCollectionItem %}

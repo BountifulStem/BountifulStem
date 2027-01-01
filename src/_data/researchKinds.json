@@ -1,0 +1,6 @@
+[
+  { "kind": "curriculum", "title": "Curriculum", "about": "Lessons, platforms, and learning materials for students and teachers.", "empty": "We have not published any curriculum here yet." },
+  { "kind": "assessment", "title": "Assessment research", "about": "How we find out what students have learned, and how teaching can respond.", "empty": "We have not published any assessment research here yet." },
+  { "kind": "study", "title": "Studies and pilots", "about": "New approaches we have tried in classrooms with partners.", "empty": "We have not published any studies here yet." },
+  { "kind": "publication", "title": "Reports and publications", "about": "Program reports, papers, and articles to read and cite.", "empty": "We have not published any reports here yet." }
+]

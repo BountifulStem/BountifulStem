@@ -1,3 +1,4 @@
+import fs from "node:fs";
 import { HtmlBasePlugin } from "@11ty/eleventy";
 import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
 
@@ -29,11 +30,30 @@ export default function (eleventyConfig) {
   eleventyConfig.addCollection("events", (api) =>
     api.getFilteredByGlob("src/event/*.md").sort((a, b) => b.data.start.localeCompare(a.data.start)));
 
+  // Curriculum, research and publications. A wrong "kind" stops the build, because the item would not show anywhere.
+  const kinds = JSON.parse(fs.readFileSync("src/_data/researchKinds.json", "utf8")).map((k) => k.kind);
+  eleventyConfig.addCollection("research", (api) => api.getFilteredByGlob("src/research/*.md").map((r) => {
+    const { kind, title, summary, link, driveId, permalink } = r.data;
+    if (!kinds.includes(kind)) throw new Error(`${r.inputPath}: kind must be one of ${kinds.join(", ")}`);
+    if (!title || !summary) throw new Error(`${r.inputPath}: add a title and a summary`);
+    if (!link && !driveId && !permalink) throw new Error(`${r.inputPath}: add a link, a driveId or a permalink`);
+    return r;
+  }).sort((a, b) => (b.data.year || "9999").localeCompare(a.data.year || "9999") || a.data.title.localeCompare(b.data.title)));
+  eleventyConfig.addFilter("ofKind", (items, kind) => items.filter((r) => r.data.kind === kind));
+  eleventyConfig.addFilter("withPdf", (items) => items.filter((r) => r.data.driveId));
+
+  // Articles written with "###" and no "##" would skip a heading level for screen readers.
+  // Raise them one level and keep the smaller look.
+  eleventyConfig.addFilter("headingOrder", (html) => {
+    if (/<h2[ >]/.test(html)) return html;
+    return html.replace(/<h3([ >])/g, '<h2 class="sub"$1').replace(/<\/h3>/g, "</h2>");
+  });
+
   const fmt = (d, opts) => new Date(typeof d === "string" ? d.replace(" ", "T") + (d.length <= 10 ? "T00:00:00Z" : "Z") : d)
     .toLocaleString("en-US", { timeZone: "UTC", ...opts });
   eleventyConfig.addFilter("sitemapPages", (pages) =>
     pages.filter((p) => p.url && p.url.endsWith("/")).sort((a, b) => a.url.localeCompare(b.url)));
-  eleventyConfig.addFilter("navActive", (item, url) => item.url === url || (item.children || []).some((c) => c.url === url));
+  eleventyConfig.addFilter("navActive", (item, url) => item.url === url || (item.under && url.startsWith(item.under)) || (item.children || []).some((c) => c.url === url));
   eleventyConfig.addFilter("head", (arr, n) => (arr || []).slice(0, n));
   eleventyConfig.addFilter("readableDate", (d) => fmt(d, { year: "numeric", month: "long", day: "numeric" }));
   eleventyConfig.addFilter("eventTime", (d) => fmt(d, { hour: "numeric", minute: "2-digit" }));

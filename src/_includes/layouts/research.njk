@@ -1,0 +1,32 @@
+---
+layout: base.njk
+---
+{# One publication, study or curriculum item. Fields are explained in docs/training/webmaster-guide.md. #}
+<article>
+  <header class="article-head container container-narrow">
+    <p class="eyebrow"><a href="/curriculum-assessment-research/">Curriculum &amp; Assessment Research</a></p>
+    <h1>{{ title }}</h1>
+    <p class="lede">{{ summary }}</p>
+    <dl class="facts">
+      {% if type %}<div><dt>Type</dt><dd>{{ type }}</dd></div>{% endif %}
+      {% if year %}<div><dt>Year</dt><dd>{{ year }}</dd></div>{% endif %}
+      {% if authors %}<div><dt>Author</dt><dd>{{ authors }}</dd></div>{% endif %}
+      {% if status %}<div><dt>Status</dt><dd>{{ status }}</dd></div>{% endif %}
+      {% if funder %}<div><dt>Funded by</dt><dd>{{ funder }}</dd></div>{% endif %}
+    </dl>
+    {% if driveId %}<a class="btn btn-primary" href="https://drive.google.com/file/d/{{ driveId }}/view" rel="noopener" target="_blank">Open the PDF</a>{% elif link %}<a class="btn btn-primary" href="{{ link }}">{{ linkText or "Open" }}</a>{% endif %}
+  </header>
+  <div class="container container-narrow prose research-body">
+    {{ content | safe }}
+    {% if authors and year %}
+    <h2>How to cite this</h2>
+    <p class="citation">{{ authors }}{% if not authors.endsWith(".") %}.{% endif %} ({{ year }}). <em>{{ citationTitle or title }}</em>. {% if authors != site.name %}{{ site.name }}. {% endif %}{{ site.url }}{{ page.url }}</p>
+    {% endif %}
+  </div>
+  {% if driveId %}
+  <div class="container container-wide research-pdf">
+    <div class="resource"><iframe src="https://drive.google.com/file/d/{{ driveId }}/preview" title="{{ title }}" loading="lazy"></iframe></div>
+  </div>
+  {% endif %}
+  <div class="container container-narrow research-back"><a class="btn btn-outline" href="/curriculum-assessment-research/">Back to all curriculum and research</a></div>
+</article>

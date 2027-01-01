@@ -10,9 +10,10 @@ C4 is a way to draw a system at several zoom levels: the whole system, its main 
 
 Who uses the website, and which outside services it relies on.
 
-![System context: visitors, content team and board around the website, GitHub, Donorbox, FormSubmit, email, Google Drive and YouTube](images/diagrams/c4-1-context.png)
+![System context: visitors, content team and board around the website, GitHub, Donorbox, FormSubmit, email, Google Drive, YouTube and RoboPath](images/diagrams/c4-1-context.png)
 
 - The site has no database. Payments, messages, documents and video are handled by outside services.
+- RoboPath is a separate learning platform with its own sign-in. This website only links to it.
 - GitHub holds the source and its full history, and publishes the site today.
 
 ## Level 2: Containers
@@ -38,12 +39,13 @@ What happens inside a build.
 | Component | File | What to know |
 |----------------|-----------------------------|--------------------------------------------|
 | Build settings | `eleventy.config.js` | Collections, date filters, photo sizes and photo grids |
-| Content | `src/news`, `programs`, `event`, `leadership`, `legal` | One Markdown file per page |
+| Content | `src/news`, `programs`, `event`, `leadership`, `legal`, `research` | One Markdown file per page |
 | Designed pages | `src/*.njk` | Home, About Us, Donate and similar pages |
 | Site settings | `src/_data/site.json` | Menu, contacts, social links, partners and documents |
 | Photo gallery | `src/_data/gallery.json`, `src/photo-gallery.njk` | Groups, photos and descriptions. The viewer is in `site.js` |
 | Partners | `_includes/partials/partner-logos.njk` | Shows a logo, or the name when there is no logo |
 | Expeditions | `src/humanitarian-expeditions.njk` | Planned trips. Uses the shared form with its own question and email subject |
+| Curriculum and research | `src/curriculum-assessment-research.njk`, `src/research/*.md`, `src/_data/researchKinds.json` | One file for each item. The groups and their wording are in the last file |
 | Redirects | `src/_data/redirects.json` | Old WordPress addresses |
 | Search engine files | `src/sitemap.njk`, `src/robots.njk` | The sitemap lists new pages by itself |
 | Layouts and partials | `src/_includes` | Shared page shapes and parts |
