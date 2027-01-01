@@ -97,7 +97,7 @@ Open [http://localhost:8080](http://localhost:8080). Pages refresh when you save
 npm run build
 ```
 
-The finished site goes into `_site/`. Expect about 61 HTML files. Do not edit `_site/` and do not commit it. Each build creates it again.
+The finished site goes into `_site/`. Expect about 62 HTML files. Do not edit `_site/` and do not commit it. Each build creates it again.
 
 ### 3.5 Make your first change
 

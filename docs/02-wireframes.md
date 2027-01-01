@@ -86,6 +86,12 @@ Photos in groups, and the viewer that opens when one is pressed.
 
 ![Wireframe of the Photo gallery page on a computer and a phone](images/wireframes/11-photo-gallery.png)
 
+## Humanitarian expeditions
+
+The planned trips, their focus and standards, and a form to register interest.
+
+![Wireframe of the Humanitarian expeditions page on a computer and a phone](images/wireframes/12-expeditions.png)
+
 ## Suggesting a layout change
 
 1. Copy the closest sketch and mark the change on it.

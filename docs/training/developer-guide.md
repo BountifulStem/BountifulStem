@@ -20,7 +20,7 @@ Version 1.1, 2027-01-01. For developers who know HTML, CSS, JavaScript and Git.
 | Script | One small file, no framework or bundler |
 | Photos | `eleventy-img` transform: WebP plus the original format, widths 400, 640, 800, 1200 and 1920 |
 | Fonts | Inter and Roboto Slab, served from the site |
-| Output | 61 HTML files in `_site/`, about 40 MB, mostly resized photos |
+| Output | 62 HTML files in `_site/`, about 40 MB, mostly resized photos |
 | Tests | No automated tests in the repository. The testing matrix records checks |
 | Backend | None |
 
@@ -205,11 +205,12 @@ find _site -name '*.html' | wc -l
 | Two versions are published | The workflow also builds the `original` tag, with its own packages |
 | `/Authors.html` | It breaks the usual address style and is not in the menu |
 | Region pages list programs by hand | Adding a program file does not update `/africa/` or `/united-states/` |
-| Header logo name | `aria-label` does not match the visible words (DEF-01) |
+| Header logo name | The link is named by its visible words. Do not add an `aria-label` to it |
+| Shared form | `formTitle`, `formSubject`, `formPrompt` and `formNote` change its wording. Set them just before the include |
 
 ## Suggested improvements, in order
 
-1. Fix DEF-01 and DEF-06, which are small accessibility changes.
+1. Fix DEF-06, a small accessibility change.
 2. Add the pull request build check from the setup guide.
 3. Add `sitemap.xml` and `robots.txt` (DEF-07).
 4. Give pages their own descriptions (DEF-05).
@@ -224,7 +225,7 @@ find _site -name '*.html' | wc -l
 |--------|----------------------------------------------------------------------------------|
 | 1 | Run the site. Read the config, script and base layout |
 | 2 | Trace one story from Markdown to HTML |
-| 3 | Fix DEF-01 on a branch and open a pull request |
+| 3 | Fix DEF-06 on a branch and open a pull request |
 | 4 | Read the support and Cloudflare guides. Read a real Actions run |
 | 5 | Pick an improvement and agree the approach with the webmaster |
 

@@ -40,6 +40,7 @@ A trust zone is an area with its own rules about who may do what. Data is checke
 |---------------|-----------------|----------------------------------------|--------|
 | Donate | Name, email, card | Visitor to Donorbox, inside its own frame | No |
 | Send a form | Name, email, phone, message | Visitor to FormSubmit, then the info@ mailbox | No |
+| Register interest in an expedition | Name, email, phone, country of interest. The form asks people not to send medical details | Visitor to FormSubmit, then the info@ mailbox | No |
 | Open a document | Technical details such as IP address | Visitor to Google Drive | No |
 | Play a video | Technical details, possibly cookies | Visitor to YouTube, only after a click | No |
 | Press a social icon | Technical details | Visitor to that network, only after a click | No |

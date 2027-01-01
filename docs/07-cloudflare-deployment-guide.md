@@ -132,7 +132,7 @@ Button names may differ slightly, because Cloudflare updates its dashboard often
 
 6. Do **not** set `PATH_PREFIX`. That is only for the GitHub Pages subfolder.
 7. Select **Save and Deploy**.
-8. Watch the build log. It should list 63 written files, because the two Cloudflare files are added to the 61 pages.
+8. Watch the build log. It should list 64 written files, because the two Cloudflare files are added to the 62 pages.
 
 The project name must match `name` in `cloudflare.config.ts`, or builds fail.
 
