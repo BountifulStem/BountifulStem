@@ -16,7 +16,7 @@ description: Meet the board and leadership team of Bountiful STEM Educational Fo
     <div class="team-member">
     {%- if person.url %}
     <a class="team-card" href="{{ person.url }}">
-      <img src="{{ person.data.photo }}" alt="Portrait of {{ person.data.name }}" loading="lazy" width="384" height="388">
+      <img src="{{ person.data.photo }}" alt="{% if "Profile.png" in person.data.photo %}{% else %}Portrait of {{ person.data.name }}{% endif %}" loading="lazy" width="384" height="388">
       <h3>{{ person.data.name }}</h3>
       <span>Read bio →</span>
     </a>

@@ -135,7 +135,7 @@ On 2027-01-01 the steps below cleared 8 high-severity findings, and the built si
    npm audit fix
    ```
 
-3. Build, and check that about 64 pages are created.
+3. Build, and check that about 65 pages are created.
 4. Check Home, a story, a program, Events and Donate.
 5. Merge after review. Do not use `npm audit fix --force` without a developer, because it can install versions that break the build.
 
