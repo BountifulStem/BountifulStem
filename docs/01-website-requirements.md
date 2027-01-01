@@ -136,7 +136,7 @@ These problems are open. DEF-02, 03, 04, 09, 10 and 11 were fixed on 2026-12-31,
 | DEF-12 | Low | The Dreamers Wish logo is cropped, and the Goethe-Institut logo appears to be. | Supply full logo files. |
 | DEF-13 | Medium | The main address still shows the first WordPress copy. The approved version is under /new/. | Approve the new version, then publish it at the main address. |
 | DEF-14 | Low | A page at /Authors.html is published but no page links to it. | Decide whether to keep, link or remove it. |
-| DEF-15 | Low | 2 of 48 pages send more than 500 KB on a sharp phone screen: Home 765 KB and Photo Gallery 738 KB. Before the 2027-01-01 photo fix it was 9 pages, and Home sent 1,563 KB. | Accept these two photo-heavy pages, or show fewer photos on them. |
+| DEF-15 | Low | 2 of 49 pages send more than 500 KB on a sharp phone screen: Home 765 KB and Photo Gallery 738 KB. Before the 2027-01-01 photo fix it was 9 pages, and Home sent 1,563 KB. | Accept these two photo-heavy pages, or show fewer photos on them. |
 | DEF-16 | Medium | Anyone with Write access can publish straight to main. Dependabot security updates and secret scanning are off. | Follow Part 5 of the setup guide, then turn on both alerts under Settings, Advanced Security. |
 | DEF-17 | Low | VEX Robotics, Ghana Ministry of Education and Utah Valley Refugees show as a name, because no official logo file was available. | Get each logo and its permission from the partner, then add it. |
 | DEF-22 | Low | Citations on publication pages use bountifulstem.org addresses. They will not open until the new site is on that domain. | Move the domain before sharing citations, or share the temporary address for now. |
