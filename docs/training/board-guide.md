@@ -12,10 +12,10 @@ Version 1.1, 2027-01-01. No technical knowledge needed. Reading time is about 15
 | Where to see it | [bountifulstem.github.io/BountifulStem/new/](https://bountifulstem.github.io/BountifulStem/new/) |
 | Main domain | bountifulstem.org has not been moved to the new site |
 | Hosting | GitHub Pages now. A move to Cloudflare is proposed, not started |
-| Testing | 122 tests planned. 70 passed, 5 found a problem and 47 have not been run |
+| Testing | 131 tests planned. 77 passed, 4 found a problem and 50 have not been run |
 | Not tested | A real donation, real form delivery, and most real phones and browsers |
 
-**New since the last version:** a LinkedIn link, a photo gallery, more partners and a [security architecture](../09-security-architecture.md) document.
+**New since the last version:** a LinkedIn link, a photo gallery, more partners, a page for expeditions, a page for curriculum and research, and a [security architecture](../09-security-architecture.md) document.
 
 The tests that have not been run need a person, a live account or board approval. They should be finished before the domain is moved.
 
@@ -81,6 +81,7 @@ Comments are public. Send private concerns by email.
 | Legal and donation policies | Spelling and broken links |
 | Financial figures and tax status | Ordinary stories with checked facts |
 | Leadership names and biographies | Event dates and venues |
+| Research and publications | Ordinary curriculum updates |
 | New partner names and logos | Photo replacements with permission |
 | New services that collect personal data | Package and security updates |
 | Hosting, domain and donation service changes | Small layout fixes |
@@ -98,7 +99,9 @@ Comments are public. Send private concerns by email.
 | Our Leadership | Are names, roles and photos current? One person has no biography page |
 | Authors | A page at `/Authors.html` is published but not linked. Should it stay? |
 | Donation, cookie and terms pages | Do they match how the foundation works today? |
-| Resource Center | Are both documents current, and meant to be public? |
+| Curriculum & Assessment Research | Does the board agree to the six research standards? Are the RoboPath and reading pilot details right? |
+| Timpanogos report | Do the author and year on the site match the report? |
+| Resource Center | Is each document current, and meant to be public? |
 
 ## Main risks
 

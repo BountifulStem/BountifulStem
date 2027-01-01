@@ -21,7 +21,7 @@ With Bountiful Technologies Ltd, we host the Ghana VEX Robotics regional and nat
 
 ### Curriculum Development
 
-We develop locally relevant learning materials aligned with Ghana’s curriculum standards that connect science lessons to everyday life and local careers.
+We develop locally relevant learning materials aligned with Ghana’s curriculum standards that connect science lessons to everyday life and local careers. [See our curriculum and research](/curriculum-assessment-research/).
 
 ### Girl Powered STEM Initiative
 

@@ -81,7 +81,7 @@ GitHub does not test a pull request before the merge today. The setup guide, Par
 
 The header is nearly full on small laptops. After any change to the top-level menu, check widths of 1201 and 1280 pixels.
 
-**Add a document to the Resource Center:**
+**Add an official document to the Resource Center:** (for reports and research, see Lesson 4)
 
 1. Upload the PDF to a Google Drive folder owned by the foundation.
 2. Set sharing to **Anyone with the link: Viewer**.
@@ -93,14 +93,6 @@ The header is nearly full on small laptops. After any change to the top-level me
 ```
 
 5. After publishing, open it in a private window.
-
-**Add a website to the Resource Center:** use `url` and `button` in place of `driveId`:
-
-```json
-{ "title": "RoboPath", "summary": "One sentence.", "url": "https://example.org/", "button": "Open RoboPath" }
-```
-
-Say in the summary if people need an account. RoboPath visitors must sign in.
 
 **Add a partner:** get the partner's agreement first. Without a logo, add only the name:
 
@@ -152,6 +144,46 @@ Text.
 Then add it to the menu in `site.json`. Region pages such as `/africa/` are written by hand, so ask a developer to add it there too.
 
 Give every new biography, policy and event its own `description`. Search engines and link previews use it. Programs and stories use `excerpt` instead.
+
+**Curriculum, research or a publication:** create `src/research/name.md`. It appears on the Curriculum & Assessment Research page by itself:
+
+```markdown
+---
+title: "Title of the work"
+kind: "publication"
+type: "Journal article"
+year: "2027"
+authors: "Family name, A., & Family name, B."
+summary: "One or two plain sentences: what you found and why it matters to a teacher."
+driveId: "PASTE-ID-HERE"
+permalink: "/research/short-name/"
+---
+
+## Summary
+
+Who took part, what was done, what was found, and what it cannot tell us.
+```
+
+| Field | What to enter |
+|--------------|----------------------------------------------------------------------|
+| `kind` | `curriculum`, `assessment`, `study` or `publication`. It chooses the group. Any other word stops the build |
+| `title`, `summary` | Always needed |
+| `type`, `year`, `authors` | Shown to readers. The citation appears when both `authors` and `year` are filled in |
+| `funder`, `status` | Optional. For example, `status: "Ongoing"` |
+| `driveId` | The PDF in Google Drive, shared as **Anyone with the link: Viewer** |
+| `permalink` | The address of its own page. Keep it the same for ever, because people will cite it |
+
+To list something that lives elsewhere, such as RoboPath, use `link`, `linkText` and `permalink: false` in place of `driveId` and `permalink`. See `src/research/robopath.md`.
+
+Before you publish:
+
+1. Every author agrees, and the names are in the right order.
+2. No student can be identified from names, photos, small groups or school details.
+3. If a journal published it, its rules allow a public copy. If not, use `link` to send readers to the journal.
+4. The PDF has real text that can be selected, headings, and descriptions on its charts and pictures.
+5. A second person has checked the figures.
+
+The introduction to each group, and the note shown when a group is empty, are in `src/_data/researchKinds.json`.
 
 **Leadership:** create `src/leadership/name.md`:
 

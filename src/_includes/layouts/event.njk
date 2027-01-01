@@ -16,7 +16,7 @@ layout: base.njk
   {% if image %}<div class="container container-narrow article-image"><img src="{{ image }}" alt="" loading="eager" sizes="(min-width: 900px) 860px, 100vw"></div>{% endif %}
   <div class="section section-flush-top">
     <div class="container container-narrow prose">
-      {{ content | safe }}
+      {{ content | headingOrder | safe }}
       <p><a href="/events/">← All events</a></p>
     </div>
   </div>

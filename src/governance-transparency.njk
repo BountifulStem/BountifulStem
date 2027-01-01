@@ -15,6 +15,9 @@ description: Governance and financial transparency at Bountiful STEM Educational
       {%- for r in site.resources %}
       <li><a href="https://drive.google.com/file/d/{{ r.driveId }}/view" rel="noopener" target="_blank">{{ r.title }}</a></li>
       {%- endfor %}
+      {%- for r in collections.research | withPdf %}
+      <li><a href="{{ r.url }}">{{ r.data.title }}</a></li>
+      {%- endfor %}
     </ul>
     <h2>Leadership</h2>
     <p>The foundation is guided by a volunteer board and leadership team. <a href="/our-leadership/">Meet our leadership</a>.</p>

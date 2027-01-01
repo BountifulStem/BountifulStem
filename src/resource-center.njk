@@ -2,21 +2,36 @@
 layout: base.njk
 title: Resource Center
 permalink: /resource-center/
-description: Learning tools, reports, and documents from Bountiful STEM Educational Foundation.
+description: Reports and documents from Bountiful STEM Educational Foundation.
 ---
-{% set heroEyebrow = "Resource Center" %}
-{% set heroTitle = "Learning tools, reports & documents" %}
-{% set heroText = "RoboPath for young coders, our program reports, and our tax-exempt status." %}
+{# Official documents come from "resources" in site.json. Reports come from the files in src/research. #}
+{% set heroEyebrow = "Resources" %}
+{% set heroTitle = "Reports & documents" %}
+{% set heroText = "Our tax-exempt status and program reports." %}
 {% include "partials/page-hero.njk" %}
 <section class="section">
   <div class="container container-wide">
+    <div class="resource resource-pointer">
+      <div class="resource-head">
+        <div><h2>Looking for RoboPath or our curriculum?</h2><p>RoboPath, learning materials, studies, and publications now have their own page.</p></div>
+        <a class="btn btn-primary" href="/curriculum-assessment-research/">Curriculum &amp; research</a>
+      </div>
+    </div>
     {%- for r in site.resources %}
     <div class="resource">
       <div class="resource-head">
-        <div><h3>{{ r.title }}</h3><p>{{ r.summary }}</p></div>
-        <a class="btn btn-outline" href="{{ r.url or 'https://drive.google.com/file/d/' + r.driveId + '/view' }}" rel="noopener" target="_blank">{{ r.button or "Open PDF" }}</a>
+        <div><h2>{{ r.title }}</h2><p>{{ r.summary }}</p></div>
+        <a class="btn btn-outline" href="https://drive.google.com/file/d/{{ r.driveId }}/view" rel="noopener" target="_blank">Open PDF<span class="sr-only">: {{ r.title }}</span></a>
       </div>
-      {% if r.driveId %}<iframe src="https://drive.google.com/file/d/{{ r.driveId }}/preview" title="{{ r.title }}" loading="lazy" allow="autoplay"></iframe>{% endif %}
+      <iframe src="https://drive.google.com/file/d/{{ r.driveId }}/preview" title="{{ r.title }}" loading="lazy" allow="autoplay"></iframe>
+    </div>
+    {%- endfor %}
+    {%- for r in collections.research | withPdf %}
+    <div class="resource">
+      <div class="resource-head">
+        <div><h2>{{ r.data.title }}</h2><p>{{ r.data.summary }}</p></div>
+        <a class="btn btn-outline" href="{{ r.url }}">Read the report<span class="sr-only">: {{ r.data.title }}</span></a>
+      </div>
     </div>
     {%- endfor %}
   </div>

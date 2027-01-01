@@ -76,7 +76,7 @@ Both pages share one form design.
 
 ## Resource Center and page not found
 
-Documents, and the page shown for a wrong address.
+Official documents, program reports, and the page shown for a wrong address.
 
 ![Wireframe of the Resource Center and page not found screens on a computer and a phone](images/wireframes/10-resources-404.png)
 
@@ -91,6 +91,12 @@ Photos in groups, and the viewer that opens when one is pressed.
 The planned trips, their focus and standards, and a form to register interest.
 
 ![Wireframe of the Humanitarian expeditions page on a computer and a phone](images/wireframes/12-expeditions.png)
+
+## Curriculum and assessment research
+
+RoboPath, the library in four groups, the research standards, and the page each publication gets.
+
+![Wireframe of the Curriculum and assessment research page on a computer and a phone](images/wireframes/13-research.png)
 
 ## Suggesting a layout change
 

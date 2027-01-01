@@ -21,7 +21,7 @@ Students explore:
 
 By making STEM exciting and accessible, we nurture curiosity and confidence while helping students become lifelong learners.
 
-Read the [2025 Timpanogos Elementary School STEM Summer Camp Report](/resource-center/) for results and highlights.
+Read the [2025 Timpanogos Elementary School STEM Summer Camp Report](/research/timpanogos-stem-camp-report-2025/) for results and highlights.
 
 ![Students working on laptops in a classroom while instructors help](/images/2026/10/blog-a-2.jpg)
 

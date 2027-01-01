@@ -1,0 +1,119 @@
+---
+layout: base.njk
+title: Curriculum & Assessment Research
+permalink: /curriculum-assessment-research/
+description: Curriculum, assessment research, and publications from Bountiful STEM, including RoboPath, our robotics and coding pathways for Grades 5–8.
+---
+{# The lists on this page are filled from the files in src/research. Add a file there to add an item. #}
+{% set heroEyebrow = "Resources" %}
+{% set heroTitle = "Curriculum & assessment research" %}
+{% set heroText = "One home for what we teach, how we check learning, and what we find out. Use it, question it, and help us improve it." %}
+{% set heroImage = "/images/2026/10/Bl-4.jpeg" %}
+{% include "partials/page-hero.njk" %}
+
+<section class="section section-tight">
+  <div class="container">
+    <nav aria-label="On this page">
+      <ul class="gallery-jump">
+        <li><a href="#robopath">RoboPath</a></li>
+        {%- for g in researchKinds %}
+        <li><a href="#{{ g.kind }}">{{ g.title }}</a></li>
+        {%- endfor %}
+        <li><a href="#standards">Our standards</a></li>
+        <li><a href="#take-part">Take part</a></li>
+      </ul>
+    </nav>
+  </div>
+</section>
+
+<section class="section section-flush-top" id="robopath">
+  <div class="container split">
+    <div>
+      <p class="eyebrow">Featured platform</p>
+      <h2>RoboPath</h2>
+      <p class="lede">Robotics and coding pathways for Grades 5–8. Students read a short lesson, program a robot on a grid, check what they learned, and earn certificates.</p>
+      <ul class="checklist">
+        <li>24 modules of lessons, practice, and quizzes</li>
+        <li>A certificate for each finished pathway</li>
+        <li>A dashboard for teachers</li>
+      </ul>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://robopath-1-0.pages.dev/" rel="noopener" target="_blank">Open RoboPath</a>
+        <a class="btn btn-outline" href="/contact/">Ask about access</a>
+      </div>
+      <p class="meta" style="margin-top:16px">Students and teachers need a RoboPath account to sign in.</p>
+    </div>
+    <div class="order-first-mobile"><img class="rounded-img platform-img" src="/images/2027/01/robopath-grid.png" alt="A RoboPath grid showing a robot’s route to a flag, beside the four lines of code that move it" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="section bg-soft">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Library</p>
+      <h2>Curriculum, research, and publications</h2>
+      <p class="lede">Newest first in each group. We add work here as it is ready to share.</p>
+    </div>
+    {%- for g in researchKinds %}
+    <div class="research-group" id="{{ g.kind }}">
+      <h3>{{ g.title }}</h3>
+      <p>{{ g.about }}</p>
+      {%- set items = collections.research | ofKind(g.kind) %}
+      {%- if items.length %}
+      <ul class="research-list">
+        {%- for r in items %}
+        {%- set href = r.url or r.data.link %}
+        <li>
+          <div>
+            <h4>{{ r.data.title }}</h4>
+            <p>{{ r.data.summary }}</p>
+            <p class="meta">{% if r.data.type %}{{ r.data.type }} · {% endif %}{% if r.data.year %}{{ r.data.year }}{% endif %}{% if r.data.status %}{% if r.data.year %} · {% endif %}{{ r.data.status }}{% endif %}</p>
+          </div>
+          <a class="btn btn-outline" href="{{ href }}"{% if href.startsWith("http") %} rel="noopener" target="_blank"{% endif %}>{{ r.data.linkText or "Read the report" }}{% if not r.data.linkText %}<span class="sr-only">: {{ r.data.title }}</span>{% endif %}</a>
+        </li>
+        {%- endfor %}
+      </ul>
+      {%- else %}
+      <p class="empty-note">{{ g.empty }}</p>
+      {%- endif %}
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="section" id="standards">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">How we will work</p>
+      <h2>Our standards for research we publish</h2>
+      <p class="lede">Teachers and families should be able to trust what they find here. This is what we will aim for in new work.</p>
+    </div>
+    <div class="grid-3">
+      <div class="feature"><h3>Useful to teachers</h3><p>Each publication will start with a short summary in plain language that says what it means for the classroom.</p></div>
+      <div class="feature"><h3>Safe for students</h3><p>We will get permission, collect only what we need, and never publish anything that could identify a student.</p></div>
+      <div class="feature"><h3>Fair to every learner</h3><p>We will check that materials and tests suit students’ languages, cultures, and access needs.</p></div>
+      <div class="feature"><h3>Clear about methods</h3><p>We will say who took part, how the work was done, and what it cannot tell us.</p></div>
+      <div class="feature"><h3>Honest about results</h3><p>We will share what did not work as well as what did, and name who paid for the work.</p></div>
+      <div class="feature"><h3>Easy to find and cite</h3><p>Each publication will have its own page with its author, year, and a suggested citation.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-warm" id="take-part">
+  <div class="container split">
+    <div>
+      <p class="eyebrow">Take part</p>
+      <h2>Build and test ideas with us</h2>
+      <p class="lede">We welcome teachers, schools, universities, and researchers who want to try our materials, share curricula, or plan a study.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="/partners/#partner-form">Propose a partnership</a>
+        <a class="btn btn-outline" href="/contact/">Ask a question</a>
+      </div>
+    </div>
+    <div class="form-card">
+      <h3>Research experience on our team</h3>
+      <p>Seth Ogoe Ayim, our Co-founder and Executive Director, is a Ph.D. candidate in Measurement and Evaluation at Brigham Young University, with research on STEM curriculum and teacher professional development.</p>
+      <a href="/seth-ogoe-ayim/">Read Seth’s biography</a>
+    </div>
+  </div>
+</section>

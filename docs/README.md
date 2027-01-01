@@ -36,9 +36,10 @@ Editable diagram files are in [images/diagrams](images/diagrams), and ready-to-c
 
 - LinkedIn added to the footer.
 - New Photo Gallery page, with 39 photos already published on the site.
+- New Curriculum & Assessment Research page, which now holds RoboPath. Each publication gets its own page and citation.
 - More partners on Home and Partners. Four new logos came from the partners' own websites. Three partners show by name until a logo is supplied.
-- New security architecture document, two new user flows and a gallery wireframe.
-- Testing matrix: 25 more tests, a Security sheet, and updated problem list. The page weight result in version 1.0 was too low and is corrected.
+- New security architecture document, five new user flows, and wireframes for the gallery, expeditions and research pages.
+- Testing matrix: more tests, a Security sheet, and updated problem list. The page weight result in version 1.0 was too low and is corrected.
 
 ## Keeping this up to date
 
