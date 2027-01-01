@@ -3,6 +3,7 @@ title: "Donation Policy"
 layout: "page.njk"
 permalink: "/donation-policy/"
 updated: "2026-10-22"
+description: "How donations to Bountiful STEM Educational Foundation are made, received, managed, and used to support STEM education for children and communities."
 ---
 
 ## 1\. Our Commitment

@@ -3,6 +3,7 @@ title: "Cookie Policy"
 layout: "page.njk"
 permalink: "/cookie-policy/"
 updated: "2026-10-22"
+description: "How the Bountiful STEM Educational Foundation website uses cookies and similar technologies, the types we may use, and the choices you have."
 ---
 
 ## 1\. Introduction

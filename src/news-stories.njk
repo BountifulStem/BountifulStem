@@ -7,7 +7,8 @@ pagination:
   alias: posts
   addAllPagesToCollections: true
 permalink: "/news-stories/{% if pagination.pageNumber > 0 %}page/{{ pagination.pageNumber + 1 }}/{% endif %}"
-description: News and stories from Bountiful STEM Educational Foundation's STEM programs in Ghana and beyond.
+eleventyComputed:
+  description: "{% if pagination.pageNumber > 0 %}Earlier stories from Bountiful STEM Educational Foundation, page {{ pagination.pageNumber + 1 }}: computer donations, teacher training, and robotics in Ghana and beyond.{% else %}The latest news and stories from Bountiful STEM Educational Foundation's programs in Ghana and beyond.{% endif %}"
 ---
 {% set heroEyebrow = "News & Stories" %}
 {% set heroTitle = "Stories from the field" %}

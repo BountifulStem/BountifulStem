@@ -3,6 +3,7 @@ title: "Terms & Conditions"
 layout: "page.njk"
 permalink: "/terms-conditions/"
 updated: "2026-10-22"
+description: "The terms that apply when you use the Bountiful STEM Educational Foundation website, educational programs, and online donation services."
 ---
 
 ## 1\. Introduction

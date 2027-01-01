@@ -213,11 +213,9 @@ find _site -name '*.html' | wc -l
 
 1. Fix DEF-06, a small accessibility change.
 2. Add the pull request build check from the setup guide.
-3. Give pages their own descriptions (DEF-05).
-4. Update packages (DEF-08).
-5. Add an automated link and accessibility check to the build.
-6. Schedule a regular rebuild for events.
-7. Consider an editing screen if editors find GitHub difficult. It adds a login system to maintain.
+3. Add an automated link and accessibility check to the build.
+4. Schedule a regular rebuild for events.
+5. Consider an editing screen if editors find GitHub difficult. It adds a login system to maintain.
 
 ## First week plan
 

@@ -151,6 +151,8 @@ Text.
 
 Then add it to the menu in `site.json`. Region pages such as `/africa/` are written by hand, so ask a developer to add it there too.
 
+Give every new biography, policy and event its own `description`. Search engines and link previews use it. Programs and stories use `excerpt` instead.
+
 **Leadership:** create `src/leadership/name.md`:
 
 ```markdown
@@ -158,6 +160,7 @@ Then add it to the menu in `site.json`. Region pages such as `/africa/` are writ
 name: "Full Name"
 photo: "/images/2027/01/full-name.jpg"
 order: 9
+description: "One sentence for search results, about 150 characters."
 permalink: "/full-name/"
 ---
 
