@@ -94,6 +94,14 @@ The header is nearly full on small laptops. After any change to the top-level me
 
 5. After publishing, open it in a private window.
 
+**Add a website to the Resource Center:** use `url` and `button` in place of `driveId`:
+
+```json
+{ "title": "RoboPath", "summary": "One sentence.", "url": "https://example.org/", "button": "Open RoboPath" }
+```
+
+Say in the summary if people need an account. RoboPath visitors must sign in.
+
 **Add a partner:** get the partner's agreement first. Without a logo, add only the name:
 
 ```json

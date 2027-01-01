@@ -5,6 +5,7 @@ pagination:
   data: collections.news
   size: 9
   alias: posts
+  addAllPagesToCollections: true
 permalink: "/news-stories/{% if pagination.pageNumber > 0 %}page/{{ pagination.pageNumber + 1 }}/{% endif %}"
 description: News and stories from Bountiful STEM Educational Foundation's STEM programs in Ghana and beyond.
 ---

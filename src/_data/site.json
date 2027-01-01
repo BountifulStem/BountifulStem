@@ -57,6 +57,7 @@
     { "name": "Achievers Ghana", "logo": "/images/2026/10/partner-1.png" }
   ],
   "resources": [
+    { "title": "RoboPath", "summary": "Robotics and coding pathways for Grades 5–8, with lessons, a robot grid, quizzes, and certificates. Students and teachers sign in with a RoboPath account.", "url": "https://robopath-1-0.pages.dev/", "button": "Open RoboPath" },
     { "title": "IRS 501(c)(3) Determination Letter", "summary": "Bountiful STEM Educational Foundation's tax-exempt status determination.", "driveId": "1ecQIWu_YlyAW6H4HTap8_lkn3BwiQfjC" },
     { "title": "Timpanogos Elementary School STEM Summer Camp Report (2025)", "summary": "Results and highlights from our STEM summer camp with Provo City School District.", "driveId": "1OkW1cOIak0bKZabgaJfhHeqSUERCx0Nj" }
   ]

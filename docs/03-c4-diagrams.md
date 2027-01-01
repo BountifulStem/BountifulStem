@@ -45,6 +45,7 @@ What happens inside a build.
 | Partners | `_includes/partials/partner-logos.njk` | Shows a logo, or the name when there is no logo |
 | Expeditions | `src/humanitarian-expeditions.njk` | Planned trips. Uses the shared form with its own question and email subject |
 | Redirects | `src/_data/redirects.json` | Old WordPress addresses |
+| Search engine files | `src/sitemap.njk`, `src/robots.njk` | The sitemap lists new pages by itself |
 | Layouts and partials | `src/_includes` | Shared page shapes and parts |
 
 There is no level 4 (code) diagram. The code is small enough to read directly.

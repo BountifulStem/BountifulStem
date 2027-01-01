@@ -1,0 +1,11 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{#- Every page is added by itself. To leave one out, set eleventyExcludeFromCollections: true in that page. #}
+{%- for p in collections.all | sitemapPages %}
+  <url><loc>{{ site.url }}{{ p.url }}</loc>{% if "/news/" in p.inputPath %}<lastmod>{{ p.date | isoDate }}</lastmod>{% endif %}</url>
+{%- endfor %}
+</urlset>
