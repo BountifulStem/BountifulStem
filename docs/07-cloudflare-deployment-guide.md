@@ -1,10 +1,36 @@
 # Cloudflare deployment guide
 
-Version 1.1, 2027-01-01. For the webmaster and developers. Board members can read "Before you start" and "What will change".
+Version 1.2, 2027-01-01. For the webmaster and developers. Board members can read "Before you start" and "What will change".
 
 This guide moves the website from GitHub Pages to Cloudflare and connects bountifulstem.org.
 
-**Status: proposed.** Nothing has been created on Cloudflare. The configuration was tested with a dry run and a local copy of Cloudflare's server. The live steps, including the domain and email, have not been tested.
+**Status: prepared, not deployed.** The repository is ready. Nothing has been created on Cloudflare. The configuration was tested with a dry run and a local copy of Cloudflare's server. The live steps, including the domain and email, have not been tested.
+
+## Where the domain stands today
+
+Read from the public DNS on 2027-01-01. Nothing was changed.
+
+| Part | Today |
+|------------------------|--------------------------------------------------------------|
+| DNS provider (nameservers) | Microsoft 365: `ns1` to `ns4.bdm.microsoftonline.com` |
+| Email | Microsoft 365 |
+| Website | `198.54.125.244`, a server named `business39-3.web-hosting.com`. This looks like Namecheap shared hosting. Confirm it in the Namecheap account |
+| DNSSEC | Off |
+| Registrar | Not confirmed. Look for the domain in the Namecheap account, or use [ICANN Lookup](https://lookup.icann.org/) |
+
+## Cloudflare or Namecheap
+
+| Topic | Cloudflare (recommended) | Namecheap hosting |
+|------------------|----------------------------------|----------------------------------|
+| Publishing | Automatic after each approved change | Files must be uploaded, or a separate upload job set up |
+| Hosting cost | Free for static files | Paid hosting plan |
+| Previews and rollback | Built in | Not built in |
+| Old addresses and security headers | Ready and tested | Would need a new `.htaccess` file |
+| DNS and email | DNS moves to Cloudflare, so every mail record must be copied | No DNS change if the website stays on the same server |
+
+If Namecheap is the registrar, keep the domain registered there. Only its nameservers change, in Phase 4. To do that in Namecheap, open **Domain List**, **Manage**, **Nameservers**, and choose **Custom DNS**.
+
+Namecheap hosting is the fallback if the board does not want to touch the DNS. It replaces WordPress in the same place, so a tested backup is needed first.
 
 ## What will change
 
@@ -26,7 +52,7 @@ Cloudflare states that requests for static files are free and unlimited. Limits 
 
 | Limit | Free plan | This site |
 |---------------------------------|------------|---------------------------------------------|
-| Files per version | 20,000 | About 700 |
+| Files per version | 20,000 | About 850 |
 | Size of one file | 25 MiB | Largest about 0.4 MB |
 | Build minutes per month | 3,000 | Usually a few minutes for each change |
 | Builds at one time | 1 | Others wait their turn |
@@ -41,7 +67,7 @@ Domain renewal and email are separate costs. Check [current limits](https://deve
 - [ ] Two people can sign in, both with two-factor authentication
 - [ ] You have Admin access to the GitHub repository
 - [ ] You can sign in to the domain registrar, which is where the domain is renewed
-- [ ] You can sign in to the current DNS provider. The project README names Microsoft 365. Confirm this
+- [ ] You can sign in to the current DNS provider. The public DNS shows Microsoft 365
 - [ ] The WordPress site is backed up and stays running
 - [ ] High-priority items in the [testing matrix](05-testing-matrix.xlsx) are reviewed
 
@@ -49,55 +75,23 @@ Domain renewal and email are separate costs. Check [current limits](https://deve
 
 ## Phase 1: Prepare the repository
 
-The needed files are ready in [cloudflare-files](cloudflare-files).
+**Done on 2027-01-01.** The files are in the repository. They do not affect GitHub Pages, so both hosts can run side by side.
 
-1. Start a branch:
+To check them on your computer:
 
-   ```bash
-   git switch main && git pull && git switch -c cloudflare-setup
-   ```
-
-2. Install the Cloudflare tool for this project:
+1. Install and build:
 
    ```bash
-   npm install --save-dev cf
+   npm ci && npm run build
    ```
 
-3. Copy the configuration to the top folder:
-
-   ```bash
-   cp docs/cloudflare-files/cloudflare.config.ts .
-   ```
-
-4. Copy the redirect and header templates:
-
-   ```bash
-   cp docs/cloudflare-files/cloudflare-*.njk src/
-   ```
-
-5. Add this line to `.gitignore`:
-
-   ```text
-   .cloudflare/
-   ```
-
-6. Build the site:
-
-   ```bash
-   npm run build
-   ```
-
-7. Test without uploading. No sign-in is needed:
+2. Test without uploading. No sign-in is needed:
 
    ```bash
    npx cf deploy ./_site --dry-run
    ```
 
    The last line should be `--dry-run: exiting now.` with no errors above it.
-
-8. Commit, push and open a pull request. Merge it after review.
-
-These files do not affect GitHub Pages, so both hosts can run side by side.
 
 ### What each file does
 
@@ -172,7 +166,29 @@ This is the riskiest phase. **The same DNS settings control the foundation's ema
 
    Your list may differ. Copy what is there, not this example.
 
+4. Compare your list with these records, which were visible in the public DNS on 2027-01-01. A public lookup cannot list everything, so the provider's own list is the one to trust.
+
+   | Type | Name | Points to |
+   |-------|--------------------------|--------------------------------------------|
+   | MX | `@` | `bountifulstem-org.mail.protection.outlook.com`, priority 0 |
+   | TXT | `@` | `v=spf1 include:spf.protection.outlook.com -all` |
+   | TXT | `@` | Two ownership checks, starting `MS=` and `mscid=` |
+   | CNAME | `autodiscover` | `autodiscover.outlook.com` |
+   | CNAME | `enterpriseregistration` | `enterpriseregistration.windows.net` |
+   | CNAME | `enterpriseenrollment` | `enterpriseenrollment-s.manage.microsoft.com` |
+   | CNAME | `sip` | `sipdir.online.lync.com` |
+   | CNAME | `lyncdiscover` | `webdir.online.lync.com` |
+   | SRV | `_sip._tls` | `100 1 443 sipdir.online.lync.com` |
+   | SRV | `_sipfederationtls._tcp` | `100 1 5061 sipfed.online.lync.com` |
+   | TXT | `default._domainkey` | A DKIM key, probably for mail sent by the WordPress server |
+   | A | `@`, `mail`, `ftp`, `cpanel`, `webmail` | `198.54.125.244` |
+   | CNAME | `www` | `bountifulstem.org` |
+
+**Found while checking:** no DMARC record and no Microsoft 365 DKIM records (`selector1`, `selector2`) were visible. They help stop others sending mail in the foundation's name. Ask whoever manages Microsoft 365 about adding them. This is separate from the website move.
+
 ### 4.2 Turn off DNSSEC if it is on
+
+It was off on 2027-01-01. Check again on the day.
 
 1. At the registrar, look for **DNSSEC** or **DS records**.
 2. If it is on, turn it off and **wait at least 24 hours**. If you change nameservers while it is on, the domain can stop working.

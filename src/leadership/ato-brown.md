@@ -2,6 +2,7 @@
 name: "Ato Brown"
 photo: "/images/2026/10/Ato-Brown.png"
 order: 4
+linkedin: "https://www.linkedin.com/in/ato-brown-47402a185/"
 permalink: "/ato-brown/"
 description: "Francis Ato Brown is a retired World Bank Group Country Manager and founder of the Albert’s Haven Autism Foundation, which supports families in Ghana."
 ---

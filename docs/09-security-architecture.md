@@ -77,7 +77,7 @@ The photo viewer adds no outside code. It shows descriptions as plain text, so t
 | 3 | Two-factor sign-in has not been confirmed for every account | Each owner confirms it in writing | Board | High |
 | 4 | Permission for gallery photos has not been confirmed | Match all 39 photos to a record | Photo permission owner | High |
 | 5 | Build tools need regular updates. The last 8 high-severity findings were cleared on 2027-01-01 (DEF-08) | Run `npm audit` every three months, and `npm audit fix` on a branch | Developer | Low |
-| 6 | No security headers | They are ready in `cloudflare-files`. GitHub Pages cannot send them | Developer, with the Cloudflare move | Medium |
+| 6 | No security headers | They are ready in `src/cloudflare-headers.njk`. GitHub Pages cannot send them | Developer, with the Cloudflare move | Medium |
 | 7 | No content security policy | Start in report-only mode after the move | Developer | Low |
 | 8 | No written rule for consent and storage of student data in research | Agree one before collecting data. Ask for legal or ethics advice where the law requires it | Board and research lead | High, before any new study |
 
