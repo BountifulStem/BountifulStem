@@ -95,7 +95,7 @@ Comments are public. Send private concerns by email.
 | Home and Partners | Has each of the 11 partners agreed to its name and logo being shown? |
 | Humanitarian Expeditions | Does the board agree to the plans, the standards and the wording on Liberia? Has a health professional read it? |
 | Every page footer | Is the LinkedIn link the foundation's official page? |
-| Our Leadership | Are names, roles and photos current? Thomas Campbell has no biography page or photo. Andy Hiatt has no photo, and the biography does not give a role at the foundation |
+| Our Leadership | Are names, roles and photos current? Thomas Campbell has no biography page. Andy Hiatt’s biography does not give a role at the foundation |
 | Authors | A page at `/Authors.html` is published but not linked. Should it stay? |
 | Donation, cookie and terms pages | Do they match how the foundation works today? |
 | Curriculum & Assessment Research | Does the board agree to the six research standards? Are the RoboPath and reading pilot details right? |

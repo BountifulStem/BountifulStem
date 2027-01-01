@@ -1,6 +1,6 @@
 ---
 name: "Andy Hiatt"
-photo: "/images/2026/10/Profile.png"
+photo: "/images/2027/01/Andy-Hiatt.png"
 order: 9
 linkedin: "https://www.linkedin.com/in/andyhiatt/"
 permalink: "/andy-hiatt/"
