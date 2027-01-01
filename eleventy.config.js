@@ -53,7 +53,7 @@ export default function (eleventyConfig) {
     .toLocaleString("en-US", { timeZone: "UTC", ...opts });
   eleventyConfig.addFilter("sitemapPages", (pages) =>
     pages.filter((p) => p.url && p.url.endsWith("/")).sort((a, b) => a.url.localeCompare(b.url)));
-  eleventyConfig.addFilter("navActive", (item, url) => item.url === url || (item.under && url.startsWith(item.under)) || (item.children || []).some((c) => c.url === url));
+  eleventyConfig.addFilter("navActive", (item, url) => item.url === url || (item.under && String(url).startsWith(item.under)) || (item.children || []).some((c) => c.url === url));
   eleventyConfig.addFilter("head", (arr, n) => (arr || []).slice(0, n));
   eleventyConfig.addFilter("readableDate", (d) => fmt(d, { year: "numeric", month: "long", day: "numeric" }));
   eleventyConfig.addFilter("eventTime", (d) => fmt(d, { hour: "numeric", minute: "2-digit" }));
