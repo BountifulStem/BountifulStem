@@ -1,6 +1,6 @@
 # Wireframes
 
-Version 1.0, 2026-12-31. For the board, marketing, designers and developers.
+Version 1.1, 2027-01-01. For the board, marketing, designers and developers.
 
 A wireframe is a plain sketch of a page. It shows what goes where and why, without final colors, photos or wording. These sketches were drawn from the current site, so they show the approved layout. Use them to plan changes before anyone writes code.
 
@@ -16,7 +16,8 @@ A wireframe is a plain sketch of a page. It shows what goes where and why, witho
 | Header | Logo, menu, Contact and Donate. Stays the same on every page |
 | Menu button | Replaces the full menu at 1200 pixels and narrower |
 | Call to action | "We'd love to hear from you" appears above every footer |
-| Footer | Mission, social links, main pages, policies and contact details |
+| Footer | Mission, social links (Facebook, Instagram, X, YouTube, LinkedIn), main pages, policies and contact details |
+| Partners | On Home and Partners. A logo, or the partner's name until a logo is supplied |
 | Content width | 1200 pixels at most, with side margins of 16 to 32 pixels |
 
 ## Home
@@ -35,7 +36,7 @@ Explains the mission, results and places of work.
 
 Used by all six programs.
 
-![Wireframe of the Program page page on a computer and a phone](images/wireframes/03-program.png)
+![Wireframe of the Program page on a computer and a phone](images/wireframes/03-program.png)
 
 ## News & Stories
 
@@ -77,7 +78,13 @@ Both pages share one form design.
 
 Documents, and the page shown for a wrong address.
 
-![Wireframe of the Resource Center and page not found page on a computer and a phone](images/wireframes/10-resources-404.png)
+![Wireframe of the Resource Center and page not found screens on a computer and a phone](images/wireframes/10-resources-404.png)
+
+## Photo gallery
+
+Photos in groups, and the viewer that opens when one is pressed.
+
+![Wireframe of the Photo gallery page on a computer and a phone](images/wireframes/11-photo-gallery.png)
 
 ## Suggesting a layout change
 

@@ -15,7 +15,8 @@
     { "name": "Facebook", "icon": "facebook", "url": "https://web.facebook.com/BStemEdu.foundation/" },
     { "name": "Instagram", "icon": "instagram", "url": "https://www.instagram.com/bountiful_stem_foundation/" },
     { "name": "X (Twitter)", "icon": "x", "url": "https://x.com/FoundationBse" },
-    { "name": "YouTube", "icon": "youtube", "url": "https://www.youtube.com/channel/UCxgNbbe1tUIkeO91cFodcOg" }
+    { "name": "YouTube", "icon": "youtube", "url": "https://www.youtube.com/channel/UCxgNbbe1tUIkeO91cFodcOg" },
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/company/bountiful-stem-educational-foundation/" }
   ],
   "nav": [
     { "title": "Home", "url": "/" },
@@ -23,6 +24,7 @@
       { "title": "About Us", "url": "/about-us/" },
       { "title": "Partners", "url": "/partners/" },
       { "title": "Our Leadership", "url": "/our-leadership/" },
+      { "title": "Photo Gallery", "url": "/photo-gallery/" },
       { "title": "Governance / Transparency", "url": "/governance-transparency/" }
     ]},
     { "title": "Programs", "url": "/united-states/", "children": [
@@ -41,10 +43,17 @@
     { "title": "Resource Center", "url": "/resource-center/" }
   ],
   "partners": [
-    { "name": "Bountiful STEM partner", "logo": "/images/2026/10/partner-1.png" },
-    { "name": "Bountiful Technologies", "logo": "/images/2026/10/partner-2.png" },
+    { "name": "VEX Robotics" },
+    { "name": "Robotics Education & Competition (REC) Foundation", "logo": "/images/2027/01/partner-rec-foundation.png" },
+    { "name": "Ghana Education Service", "logo": "/images/2027/01/partner-ghana-education-service.png" },
+    { "name": "Ghana Ministry of Education" },
     { "name": "Goethe-Institut", "logo": "/images/2026/10/partner-3.png" },
-    { "name": "Dreamers Wish Foundation", "logo": "/images/2026/10/partner-4.jpg" }
+    { "name": "Provo City School District", "logo": "/images/2027/01/partner-provo-city-school-district.png" },
+    { "name": "Timpanogos Elementary School", "logo": "/images/2027/01/partner-timpanogos-elementary.png", "showName": true },
+    { "name": "Utah Valley Refugees" },
+    { "name": "Dreamers Wish Foundation", "logo": "/images/2026/10/partner-4.jpg" },
+    { "name": "Bountiful Technologies", "logo": "/images/2026/10/partner-2.png" },
+    { "name": "Achievers Ghana", "logo": "/images/2026/10/partner-1.png" }
   ],
   "resources": [
     { "title": "IRS 501(c)(3) Determination Letter", "summary": "Bountiful STEM Educational Foundation's tax-exempt status determination.", "driveId": "1ecQIWu_YlyAW6H4HTap8_lkn3BwiQfjC" },

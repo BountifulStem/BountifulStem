@@ -1,19 +1,21 @@
 # Training guide: Board
 
-Version 1.0, 2026-12-31. No technical knowledge needed. Reading time is about 15 minutes.
+Version 1.1, 2027-01-01. No technical knowledge needed. Reading time is about 15 minutes.
 
 **After this training you can:** decide what is published, protect the foundation's accounts, read a website report and know what to do in an urgent situation.
 
 ## Where things stand
 
-| Topic | Position on 2026-12-31 |
+| Topic | Position on 2027-01-01 |
 |-----------------|-------------------------------------------------------------------------|
 | Website | Rebuilt from WordPress. The current version is published for review |
 | Where to see it | [bountifulstem.github.io/BountifulStem/new/](https://bountifulstem.github.io/BountifulStem/new/) |
 | Main domain | bountifulstem.org has not been moved to the new site |
 | Hosting | GitHub Pages now. A move to Cloudflare is proposed, not started |
-| Testing | 90 tests planned. 48 passed, 7 found a problem and 35 have not been run |
+| Testing | 115 tests planned. 62 passed, 9 found a problem and 44 have not been run |
 | Not tested | A real donation, real form delivery, and most real phones and browsers |
+
+**New since the last version:** a LinkedIn link, a photo gallery, more partners and a [security architecture](../09-security-architecture.md) document.
 
 The tests that have not been run need a person, a live account or board approval. They should be finished before the domain is moved.
 
@@ -27,6 +29,7 @@ The tests that have not been run need a person, a live account or board approval
 | 4 | Test donation | Approve one small gift and a named tester | The donation path has not been tested with real money |
 | 5 | Visitor statistics | Decide on a privacy-friendly tool, or none | There are no visit numbers today |
 | 6 | Accessibility target | WCAG 2.1 level AA | Helps people with disabilities use the site and sets a clear standard |
+| 7 | Require a review before publishing | Turn it on in GitHub | Anyone with Write access can publish alone today |
 
 Two of these need money or legal advice: ask for advice on policy wording and accessibility duties. This guide is not legal advice.
 
@@ -86,9 +89,10 @@ Comments are public. Send private concerns by email.
 
 | Page | Question |
 |--------------------------|----------------------------------------------------------------|
-| Every page footer | Which phone number is right? The number shown has one more digit than the number the link dials |
-| Ghana | The Donations section repeats text from Girl Powered. What should it say? |
-| Competitions | It is headed 2026/2027 but describes the games Tipping Point and Pitching In. Is that right? |
+| Every page footer | The phone number was corrected. Has someone called it to check? |
+| Photo Gallery | Is permission recorded for all 39 photos? |
+| Home and Partners | Has each of the 11 partners agreed to its name and logo being shown? |
+| Every page footer | Is the LinkedIn link the foundation's official page? |
 | Our Leadership | Are names, roles and photos current? One person has no biography page |
 | Authors | A page at `/Authors.html` is published but not linked. Should it stay? |
 | Donation, cookie and terms pages | Do they match how the foundation works today? |
@@ -103,6 +107,7 @@ Comments are public. Send private concerns by email.
 | One person holds all access | Nobody can act | Two administrators on each service |
 | A photo is used without permission | Harm to a child, loss of trust | Permission record and review |
 | An unsupported claim is published | Loss of donor trust, legal risk | Source for each figure |
+| A partner objects to its logo | Damaged relationship | Written agreement before publishing |
 | An outside service stops | No donations or messages | Regular checks, contact details on every page |
 | Private data is put on GitHub | It stays in the history | Training and review |
 

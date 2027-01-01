@@ -1,8 +1,8 @@
 # Website requirements
 
-Version 1.0, 2026-12-31. For the board, the webmaster and developers.
+Version 1.1, 2027-01-01. For the board, the webmaster and developers.
 
-This document says what the Bountiful STEM Educational Foundation website must do and how to tell that it does. It was written by studying the site as it is today, not from a signed-off brief. Rows marked **Existing** describe how the site already works. Rows marked **Proposed** need a decision from the board or webmaster.
+This document says what the Bountiful STEM Educational Foundation website must do and how to tell that it does. It was written by studying the site as it is today, not from a signed-off brief. Rows marked **Existing** describe how the site already works. Rows marked **New** were added in version 1.1. Rows marked **Proposed** need a decision from the board or webmaster.
 
 ## 1. Purpose
 
@@ -18,7 +18,7 @@ The website should help people:
 
 | Group | What they need | Main pages |
 |-------------------|-----------------------------------------|------------------------------|
-| Donors | See the effect of a gift, then give safely | Home, Donate, Governance, News |
+| Donors | See the effect of a gift, then give safely | Home, Photo Gallery, Donate, Governance |
 | Partners and sponsors | Check credibility and send a proposal | Partners, About Us, Resource Center |
 | Schools, teachers and families | Learn about programs and contact the team | Program pages, Events, Contact |
 | Students | Learn about competitions and events | Competitions, Events, News |
@@ -28,7 +28,7 @@ The website should help people:
 
 ## 3. Scope
 
-**Included:** public information pages, stories, events, leadership biographies, policies, donation form, contact and partnership forms, document viewer, old address redirects, and publishing from GitHub.
+**Included:** public information pages, stories, events, leadership biographies, photo gallery, partners, policies, donation form, contact and partnership forms, document viewer, old address redirects, and publishing from GitHub.
 
 **Not included today:** user accounts, online shop, newsletter sign-up, comments, site search, event ticketing, other languages, and a content editing screen like WordPress. Each would be a separate project.
 
@@ -40,7 +40,7 @@ Priority: **Must** is needed for the site to do its job. **Should** is important
 |----|-------------------------------------|-------------------------------------|------|-------|
 | FR-01 | **Navigation.** Every page has the same header with the logo, main menu, Contact and Donate. | Header present on all pages. All menu links open. | Must | Existing |
 | FR-02 | **Navigation.** The menu works with a mouse, touch and keyboard, and collapses to a Menu button at 1200 px and narrower. | Submenus open and close. Escape closes them. Donate is reachable on a phone. | Must | Existing |
-| FR-03 | **Navigation.** Every page has a footer with contact details, main links, policies and social links. | Footer present. Links open. | Must | Existing |
+| FR-03 | **Navigation.** Every page has a footer with contact details, main links, policies and social links, including LinkedIn. | Footer present. Links open. Five social icons show. | Must | Existing |
 | FR-04 | **Home.** The home page presents the mission, program regions, impact, donation form, video and newest stories. | All sections show. Newest three stories appear automatically. | Must | Existing |
 | FR-05 | **About.** About pages cover the foundation, partners, leadership and governance. | Pages open. Leadership shows each person in the set order. | Must | Existing |
 | FR-06 | **Programs.** Each program has its own page with region, photo, text, a support box and links to other programs. | Six program pages open from the menu or region pages. | Must | Existing |
@@ -57,6 +57,8 @@ Priority: **Must** is needed for the site to do its job. **Should** is important
 | FR-17 | **Publishing.** An approved change to main is built and published automatically. A failed build leaves the current site in place. | Publish run succeeds. A broken file stops the build. | Must | Existing |
 | FR-18 | **Search.** The site gives search engines a sitemap and a robots file. | /sitemap.xml and /robots.txt return the right content. | Should | Proposed |
 | FR-19 | **Measurement.** The foundation can see visits and popular pages with a privacy-respecting tool. | Reports show visits. The cookie policy matches the tool used. | Could | Proposed |
+| FR-20 | **Photo gallery.** Visitors can browse approved photos in groups and open each one larger. A trained non-developer can add a photo without changing code. | Gallery opens from the menu and footer. The viewer works by mouse, touch and keyboard. Photos still open without JavaScript. | Should | New |
+| FR-21 | **Partners.** Partners are shown by official logo, or by name until an approved logo is supplied. | Every partner in site.json shows on Home and Partners. No logo is cropped. | Should | New |
 
 ## 5. Quality requirements
 
@@ -71,6 +73,7 @@ Priority: **Must** is needed for the site to do its job. **Should** is important
 | NFR-07 | **Maintainability.** The site builds from the repository with documented commands and pinned package versions. | npm ci and npm run build succeed on a clean copy. | Must | Existing |
 | NFR-08 | **Recovery.** A faulty release can be undone from Git history or the host. | A practice rollback restores the earlier version. | Must | Proposed target |
 | NFR-09 | **Hosting.** The site can be served by Cloudflare at bountifulstem.org without breaking email. | Site works on the domain. Mail sends and arrives after the DNS move. | Should | Proposed |
+| NFR-10 | **Change control.** Nobody can publish to main without a review, and GitHub warns about risky packages and leaked keys. | main is protected. Dependabot alerts and secret scanning are on. | Should | Proposed |
 
 ## 6. Content rules
 
@@ -79,6 +82,7 @@ Priority: **Must** is needed for the site to do its job. **Should** is important
 | CR-01 | **Content accuracy.** Facts, figures and claims come from an approved source and state their place and period. | Each new figure has a named source in the review. | Must | Proposed rule |
 | CR-02 | **Photo consent.** Photos of children are used only with recorded permission, and names are not paired with a child’s photo without it. | Permission confirmed in each review. | Must | Proposed rule |
 | CR-03 | **Photo descriptions.** Photos that carry meaning have a short text description that matches the photo. | Every content photo has suitable alternative text. | Must | Proposed rule |
+| CR-04 | **Partner permission.** A partner name or logo is used only with that partner’s agreement and its own logo rules. | Agreement recorded for each partner. | Must | Proposed rule |
 
 ## 7. Outside services the site depends on
 
@@ -90,6 +94,7 @@ Priority: **Must** is needed for the site to do its job. **Should** is important
 | FormSubmit | Contact and partnership forms | Messages are not delivered. Visitors can still email or call |
 | Google Drive | Resource Center PDFs | Documents do not show |
 | YouTube | Video | The video does not play |
+| Facebook, Instagram, X, YouTube and LinkedIn | Social links in the footer | The link does not open. The site is not affected |
 | Domain and DNS provider | bountifulstem.org and its email | The domain and email can both stop |
 
 ## 8. Limits and assumptions
@@ -110,27 +115,27 @@ Priority: **Must** is needed for the site to do its job. **Should** is important
 | 4 | Decide who approves facts and photos of children | Protects children and the foundation's reputation |
 | 5 | Choose an analytics tool, or decide to have none | The site records no visits today |
 | 6 | Approve the accessibility target, WCAG 2.1 AA | Sets the standard for future work |
+| 7 | Confirm permission for the 39 photos in the gallery | The photos were already on the site, but the gallery makes them easier to find |
+| 8 | Confirm each partner agrees to its name and logo being shown | Partners decide how their names and logos are used |
+| 9 | Approve the security steps in [document 09](09-security-architecture.md) | One person can publish without a review today |
 
 ## 10. Known gaps
 
-These were found during testing. Details are on the Defects sheet of the [testing matrix](05-testing-matrix.xlsx).
+These problems are open. DEF-02, 03, 04, 09, 10 and 11 were fixed on 2026-12-31. Details are on the Defects sheet of the [testing matrix](05-testing-matrix.xlsx).
 
 | ID | Severity | Problem | Suggested fix |
 |-----|-------|---------------------------------------|---------------------------------------|
 | DEF-01 | Medium | Logo link: the spoken name does not contain the visible words "Bountiful STEM Educational Foundation" in the order shown, so voice control may not match it. | Remove the aria-label, or make it begin with the visible text. |
-| DEF-02 | Medium | 13 links have no text, so a screen reader cannot announce them. | Delete the empty links or add text. |
-| DEF-03 | Medium | Many gallery photos have an empty description. | Write a short description for each photo that carries meaning. |
-| DEF-04 | Medium | A home page photo is described as students, but it shows three men. | Correct the description. |
-| DEF-05 | Low | 12 pages use the same general description. Timpanogos and Provo City District share another. | Add a description to each file. |
+| DEF-05 | Low | 12 pages use the same general description. The two news list pages share another. | Add a description to each file. |
 | DEF-06 | Low | The phone menu does not open without JavaScript. | Show the menu when JavaScript is off. |
 | DEF-07 | Medium | No sitemap or robots file. | Add both before the move to the domain. |
 | DEF-08 | Medium | npm audit reports 8 high-severity findings in build tools. | Run npm audit fix on a branch. In a trial copy this cleared all 8 and still built 60 pages. |
-| DEF-09 | High | Phone shows +233 (0) 55 819 81614 but the link dials +233558198161. | Confirm the right number, then correct both values. |
-| DEF-10 | Medium | The "Donations" section on the Ghana page repeats the Girl Powered text. | Supply the correct text. |
-| DEF-11 | Medium | The Competitions page is headed 2026/2027 but describes the VEX games Tipping Point and Pitching In. Confirm these are the right games for that season. | Confirm the season and update the page. |
 | DEF-12 | Low | The Dreamers Wish logo is cropped, and the Goethe-Institut logo appears to be. | Supply full logo files. |
 | DEF-13 | Medium | The main address still shows the first WordPress copy. The approved version is under /new/. | Approve the new version, then publish it at the main address. |
 | DEF-14 | Low | A page at /Authors.html is published but no page links to it. | Decide whether to keep, link or remove it. |
+| DEF-15 | Medium | 9 of 43 pages send more than 500 KB on a sharp phone screen. Home sends 1,530 KB. | Use smaller phone photos, and load the later home slides after the first. |
+| DEF-16 | Medium | Anyone with Write access can publish straight to main. Dependabot security updates and secret scanning are off. | Follow Part 5 of the setup guide, then turn on both alerts under Settings, Advanced Security. |
+| DEF-17 | Low | VEX Robotics, Ghana Ministry of Education and Utah Valley Refugees show as a name, because no official logo file was available. | Get each logo and its permission from the partner, then add it. |
 
 ## 11. Sign-off
 

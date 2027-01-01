@@ -1,0 +1,81 @@
+[
+  {
+    "id": "competitions",
+    "title": "Robotics competitions",
+    "text": "Students and teams at VEX Robotics events.",
+    "link": { "title": "See our competitions", "url": "/competitions/" },
+    "photos": [
+      { "src": "/images/2025/06/B_C1.jpg", "alt": "A large group of students and coaches holds up the flag of Ghana" },
+      { "src": "/images/2025/06/B_B2.jpeg", "alt": "A team of girls poses with their robot at the VEX Robotics Ghana National Championship" },
+      { "src": "/images/2025/06/B_B3.jpeg", "alt": "Students wearing medals hold up the flag of Ghana" },
+      { "src": "/images/2025/06/B_B4.jpg", "alt": "Teams drive their robots on the competition field under a tent" },
+      { "src": "/images/2025/06/B_B6.jpg", "alt": "Two teams hold up their robots in front of the VEX Robotics banner" },
+      { "src": "/images/2025/06/B_B9.jpg", "alt": "An announcer reads out results at the VEX Robotics competition" },
+      { "src": "/images/2026/10/comp-1-1.jpg", "alt": "Ghanaian students at their team booth at the VEX Robotics World Championship" },
+      { "src": "/images/2026/10/comp-2-1.jpg", "alt": "Students drive their robots during a VEX IQ match" },
+      { "src": "/images/2026/10/comp-4-1.jpg", "alt": "Students from different teams pose together with their robots" }
+    ]
+  },
+  {
+    "id": "girl-powered",
+    "title": "Girls in STEM",
+    "text": "Hands-on robotics at our Girl Powered workshops and events.",
+    "link": { "title": "Read about our work in Ghana", "url": "/ghana/" },
+    "photos": [
+      { "src": "/images/2025/06/B_D1.jpg", "alt": "Girls in matching T-shirts sit around tables at a workshop" },
+      { "src": "/images/2025/06/B_D3.jpg", "alt": "Girls wait their turn with robot controllers" },
+      { "src": "/images/2025/06/B_D5.jpg", "alt": "Girls work on a hands-on activity with a mentor" },
+      { "src": "/images/2025/06/B_D6.jpg", "alt": "Girls watch a demonstration outside the workshop venue" },
+      { "src": "/images/2026/10/img-5-resize.jpg", "alt": "Two women hold up a robot at a Girl Powered event" },
+      { "src": "/images/2026/10/img-4-resize.jpg", "alt": "Students from Ghana and other countries smile together, one holding a Ghana flag" }
+    ]
+  },
+  {
+    "id": "training",
+    "title": "Classrooms and teacher training in Africa",
+    "text": "Teachers, university students, and pupils learning in Ghana and Mozambique.",
+    "link": { "title": "See our programs in Africa", "url": "/africa/" },
+    "photos": [
+      { "src": "/images/2026/10/Afr-2.jpg", "alt": "Teachers hold up their certificates after a STEM and computing teacher workshop in Ghana" },
+      { "src": "/images/2025/06/B_F2.jpeg", "alt": "Teachers learn to code on laptops at the Asesseeso STEM Center of Excellence" },
+      { "src": "/images/2025/06/B_F3.jpeg", "alt": "A trainer leads a coding session for teachers" },
+      { "src": "/images/2025/06/B_F4.jpeg", "alt": "Teachers hold up the robots they built at the center" },
+      { "src": "/images/2025/06/B_G2.jpg", "alt": "A trainer leads a teacher training session" },
+      { "src": "/images/2025/06/B_A2.jpg", "alt": "Pupils work with colorful building pieces at their desks" },
+      { "src": "/images/2025/06/B_A3.jpg", "alt": "Pupils build a large geometric shape with plastic rods" },
+      { "src": "/images/2026/10/Bl-4.jpeg", "alt": "Teachers attend a Science of Reading training session" },
+      { "src": "/images/2026/10/Afr-7.jpg", "alt": "University students in Beira, Mozambique" }
+    ]
+  },
+  {
+    "id": "donations",
+    "title": "Computer donations",
+    "text": "Equipment reaching schools in Ghana.",
+    "link": { "title": "Read our stories", "url": "/news-stories/" },
+    "photos": [
+      { "src": "/images/2025/06/B_E2.jpg", "alt": "Students, teachers, and officials gather at a school for the computer donation" },
+      { "src": "/images/2025/06/B_E3.jpeg", "alt": "Students set up the donated computers in a classroom" },
+      { "src": "/images/2026/10/Afr-6.jpg", "alt": "Students and teachers gather outside a school for a computer donation" },
+      { "src": "/images/2025/05/B_I2.jpeg", "alt": "Students use the donated computers in their school’s computer lab" },
+      { "src": "/images/2025/05/B_I3.jpg", "alt": "Staff set up the donated computers" },
+      { "src": "/images/2025/05/B_I4.jpg", "alt": "Donated desktop computers lined up outside a school" }
+    ]
+  },
+  {
+    "id": "utah",
+    "title": "Programs in Utah",
+    "text": "Camps and after-school programs with our partners in Utah.",
+    "link": { "title": "See our programs in the United States", "url": "/united-states/" },
+    "photos": [
+      { "src": "/images/2026/10/Pr-2.jpg", "alt": "Students working on laptops in a classroom while instructors help" },
+      { "src": "/images/2026/10/Pr-3.jpg", "alt": "Four students coding on laptops around a table" },
+      { "src": "/images/2026/10/Pr-8.jpg", "alt": "Students build a VEX IQ robot from a parts kit" },
+      { "src": "/images/2026/10/Pr-9.jpg", "alt": "An instructor and a student build a robot together" },
+      { "src": "/images/2026/10/Blog-A-4.jpg", "alt": "An instructor helps students assemble a VEX robot in an elementary classroom" },
+      { "src": "/images/2026/10/Blog-A-5.jpg", "alt": "Students drive their robots on a VEX IQ field while classmates watch" },
+      { "src": "/images/2026/10/Blog-A-6.jpg", "alt": "Camp participants and instructors pose together in a classroom" },
+      { "src": "/images/2026/10/Blog-A-7.jpg", "alt": "Students hold up their camp certificates with instructors" },
+      { "src": "/images/2026/10/Blog-C-7.jpg", "alt": "A group of students cheer together in a classroom" }
+    ]
+  }
+]

@@ -1,6 +1,6 @@
 # Cloudflare deployment guide
 
-Version 1.0, 2026-12-31. For the webmaster and developers. Board members can read "Before you start" and "What will change".
+Version 1.1, 2027-01-01. For the webmaster and developers. Board members can read "Before you start" and "What will change".
 
 This guide moves the website from GitHub Pages to Cloudflare and connects bountifulstem.org.
 
@@ -132,7 +132,7 @@ Button names may differ slightly, because Cloudflare updates its dashboard often
 
 6. Do **not** set `PATH_PREFIX`. That is only for the GitHub Pages subfolder.
 7. Select **Save and Deploy**.
-8. Watch the build log. It should list 62 written files, because the two Cloudflare files are added to the 60 pages.
+8. Watch the build log. It should list 63 written files, because the two Cloudflare files are added to the 61 pages.
 
 The project name must match `name` in `cloudflare.config.ts`, or builds fail.
 

@@ -1,6 +1,6 @@
 # User flows
 
-Version 1.0, 2026-12-31. For the board, marketing, designers, testers and developers.
+Version 1.1, 2027-01-01. For the board, marketing, designers, testers and developers.
 
 A user flow shows the steps a person takes to finish a task. **Dark blue** is the start, **pale blue** is a step, **yellow** is a decision, **green** is a good result, and **orange** needs attention.
 
@@ -56,6 +56,26 @@ A user flow shows the steps a person takes to finish a task. **Dark blue** is th
 - Donations and full outages come first.
 - Undo a recent change before looking for a deeper fix.
 
+## 6. Browse the photo gallery
+
+**Who:** Supporters, families, partners and the press.  
+**Good result:** The visitor sees the work and moves on to a program or story.
+
+![Flow: Browse the photo gallery](images/diagrams/flow-6-gallery.png)
+
+- Each group links to the program, story list or competition page behind the photos.
+- Anyone shown in a photo can ask for its removal. Treat this as a same-day request.
+
+## 7. Add a partner or its logo
+
+**Who:** The webmaster, with the marketing team.  
+**Good result:** The partner is shown correctly and has agreed to it.
+
+![Flow: Add a partner or its logo](images/diagrams/flow-7-partner-logo.png)
+
+- Never copy a logo from a web search. Ask the partner for its official file.
+- Until a logo arrives, the partner's name is shown in its place.
+
 ## How the flows connect to testing
 
 | Flow | Requirements | Test sheet |
@@ -65,3 +85,5 @@ A user flow shows the steps a person takes to finish a task. **Dark blue** is th
 | 3. Explore | FR-02, FR-06, FR-07, FR-08 | Functional |
 | 4. Publish a story | FR-16, FR-17, CR-01, CR-02 | Functional, Content review |
 | 5. Handle a problem | NFR-08 | Cloudflare move, Repeat checks |
+| 6. Browse the gallery | FR-20, CR-02 | Functional, Accessibility, Content review |
+| 7. Add a partner | FR-21, CR-04 | Functional, Content review |
