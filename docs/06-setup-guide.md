@@ -164,7 +164,7 @@ Record who owns each account in a private place, not in this public repository.
 
 ## Part 5: Safer publishing (recommended)
 
-Today, anyone with Write access can publish straight to `main`, and GitHub does not test a change before it is merged. An administrator can improve both.
+Today, anyone with Write access can publish straight to `main`, without a pull request, a review or a check. An administrator can stop that.
 
 1. Open **Settings**, **Rules**, **Rulesets**, then **New branch ruleset**.
 2. Target the default branch.
@@ -172,29 +172,16 @@ Today, anyone with Write access can publish straight to `main`, and GitHub does 
 4. Turn on **Block force pushes** and **Restrict deletions**.
 5. Save it as **Active**.
 
-To test every pull request, add this as `.github/workflows/check.yml`:
+### The build check
 
-```yaml
-name: Check pull request
-on:
-  pull_request:
-    branches: [main]
-permissions:
-  contents: read
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-      - run: npm ci
-      - run: npm run build
-```
+`.github/workflows/check.yml` builds the site for every pull request to `main`. It publishes nothing.
 
-This is a suggestion and has not been installed.
+- **Green tick:** the site builds. You can merge after the review.
+- **Red cross:** do not merge. Open **Details** to see which file caused the problem, correct it on the same branch, and the check runs again.
+
+The check finds mistakes that stop the build, such as a missing photo or a broken settings file. It does not check wording, links or how the page looks.
+
+To stop anyone merging when the check has failed, an administrator can edit the ruleset above, turn on **Require status checks to pass**, and add **Build website**. This has not been turned on.
 
 ## Setup problems
 

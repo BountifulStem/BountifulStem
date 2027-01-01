@@ -38,6 +38,7 @@ Editable diagram files are in [images/diagrams](images/diagrams), and ready-to-c
 - New Photo Gallery page, with 39 photos already published on the site.
 - New Curriculum & Assessment Research page, which now holds RoboPath. Each publication gets its own page and citation.
 - More partners on Home and Partners. Four new logos came from the partners' own websites. Three partners show by name until a logo is supplied.
+- GitHub now builds the site for every pull request, so a mistake that stops the build shows before the merge.
 - New security architecture document, five new user flows, and wireframes for the gallery, expeditions and research pages.
 - Testing matrix: more tests, a Security sheet, and updated problem list. The page weight result in version 1.0 was too low and is corrected.
 

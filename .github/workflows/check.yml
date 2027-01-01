@@ -1,0 +1,31 @@
+# Builds the site for every pull request, the same way deploy.yml does.
+# It publishes nothing. A red cross means: do not merge yet.
+name: Check pull request
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build website
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build the site
+        run: npx @11ty/eleventy --output=_site/new
+        env:
+          PATH_PREFIX: /BountifulStem/new/

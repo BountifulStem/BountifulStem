@@ -177,7 +177,7 @@ The full menu appears at 1201 pixels. The header is tight there, and the Donate 
 
 ## Check a change
 
-1. `npm run build` finishes. Compare the page count with `main`.
+1. `npm run build` ends without an error. Read the whole message, not only the last line. GitHub repeats the build on each pull request with `.github/workflows/check.yml`. Compare the page count with `main`.
 2. Check 320, 390, 768, 1024, 1201 and 1440 pixels.
 3. Try the page with the keyboard only.
 4. Run axe DevTools or Lighthouse in the browser.
@@ -214,11 +214,9 @@ find _site -name '*.html' | wc -l
 
 ## Suggested improvements, in order
 
-1. Fix DEF-06, a small accessibility change.
-2. Add the pull request build check from the setup guide.
-3. Add an automated link and accessibility check to the build.
-4. Schedule a regular rebuild for events.
-5. Consider an editing screen if editors find GitHub difficult. It adds a login system to maintain.
+1. Add an automated link and accessibility check to the pull request check.
+2. Schedule a regular rebuild for events.
+3. Consider an editing screen if editors find GitHub difficult. It adds a login system to maintain.
 
 ## First week plan
 
