@@ -98,6 +98,15 @@ If an account name changes, ask the webmaster to update `site.json` the same day
 
 Do not stretch, crop or recolor a logo, and do not copy one from a web search. Government emblems can have extra rules, so ask first.
 
+## Talking about expeditions
+
+The Humanitarian Expeditions page describes plans, not trips that have happened.
+
+- Say "we are planning". Do not announce dates, prices, places or partners until the board confirms them.
+- Send people to the interest form on the page. Do not collect names or health details in comments or direct messages.
+- Show people as capable and with dignity. Do not use photos of distress to raise money.
+- If someone writes that they are in danger, tell them to contact local emergency services, then tell the executive director.
+
 ## Campaign steps
 
 ### Two weeks before

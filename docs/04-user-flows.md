@@ -76,6 +76,16 @@ A user flow shows the steps a person takes to finish a task. **Dark blue** is th
 - Never copy a logo from a web search. Ask the partner for its official file.
 - Until a logo arrives, the partner's name is shown in its place.
 
+## 8. Register interest in an expedition
+
+**Who:** Possible travelers, schools, health professionals and partners.  
+**Good result:** The person understands that trips are still in planning, and the team knows who is interested.
+
+![Flow: Register interest in an expedition](images/diagrams/flow-8-expedition.png)
+
+- The form is not an application or a booking. Never ask for medical details through it.
+- If a message suggests someone is at risk, tell the executive director the same day.
+
 ## How the flows connect to testing
 
 | Flow | Requirements | Test sheet |
@@ -87,3 +97,4 @@ A user flow shows the steps a person takes to finish a task. **Dark blue** is th
 | 5. Handle a problem | NFR-08 | Cloudflare move, Repeat checks |
 | 6. Browse the gallery | FR-20, CR-02 | Functional, Accessibility, Content review |
 | 7. Add a partner | FR-21, CR-04 | Functional, Content review |
+| 8. Register interest | FR-22, CR-01 | Functional, Content review |

@@ -27,6 +27,7 @@ Version 1.1, 2027-01-01. Comfortable with web tools. No programming needed for m
 | A policy | `src/legal/` |
 | Menu, phone, email, address, social links, partners, documents | `src/_data/site.json` |
 | Photo gallery | `src/_data/gallery.json` |
+| Humanitarian Expeditions | `src/humanitarian-expeditions.njk`. Add dates, prices or partners only after the board confirms them |
 | Old addresses | `src/_data/redirects.json` |
 | Home, About, Donate, Partners, Contact and other designed pages | `src/*.njk` |
 | Colors and spacing | `src/assets/css/site.css`, with a developer |

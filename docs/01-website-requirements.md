@@ -21,6 +21,7 @@ The website should help people:
 | Donors | See the effect of a gift, then give safely | Home, Photo Gallery, Donate, Governance |
 | Partners and sponsors | Check credibility and send a proposal | Partners, About Us, Resource Center |
 | Schools, teachers and families | Learn about programs and contact the team | Program pages, Events, Contact |
+| People who want to join a trip | Learn what is planned and register interest | Humanitarian Expeditions |
 | Students | Learn about competitions and events | Competitions, Events, News |
 | Board | Confirm content is accurate and accounts are safe | All pages, documentation |
 | Webmaster, blogger, marketing | Publish and correct content easily | GitHub, News, Events |
@@ -28,7 +29,7 @@ The website should help people:
 
 ## 3. Scope
 
-**Included:** public information pages, stories, events, leadership biographies, photo gallery, partners, policies, donation form, contact and partnership forms, document viewer, old address redirects, and publishing from GitHub.
+**Included:** public information pages, stories, events, leadership biographies, photo gallery, planned expeditions, partners, policies, donation form, contact and partnership forms, document viewer, old address redirects, and publishing from GitHub.
 
 **Not included today:** user accounts, online shop, newsletter sign-up, comments, site search, event ticketing, other languages, and a content editing screen like WordPress. Each would be a separate project.
 
@@ -59,6 +60,7 @@ Priority: **Must** is needed for the site to do its job. **Should** is important
 | FR-19 | **Measurement.** The foundation can see visits and popular pages with a privacy-respecting tool. | Reports show visits. The cookie policy matches the tool used. | Could | Proposed |
 | FR-20 | **Photo gallery.** Visitors can browse approved photos in groups and open each one larger. A trained non-developer can add a photo without changing code. | Gallery opens from the menu and footer. The viewer works by mouse, touch and keyboard. Photos still open without JavaScript. | Should | New |
 | FR-21 | **Partners.** Partners are shown by official logo, or by name until an approved logo is supplied. | Every partner in site.json shows on Home and Partners. No logo is cropped. | Should | New |
+| FR-22 | **Expeditions.** A page explains the planned humanitarian expeditions to Ghana, Liberia and Mozambique, including mental health and nutrition, and lets people register interest. It says plainly that the program is in planning. | Page opens from the Programs menu and the Africa page. The form sends. No date, price, partner or result appears until the board confirms it. | Should | New |
 
 ## 5. Quality requirements
 
@@ -118,14 +120,15 @@ Priority: **Must** is needed for the site to do its job. **Should** is important
 | 7 | Confirm permission for the 39 photos in the gallery | The photos were already on the site, but the gallery makes them easier to find |
 | 8 | Confirm each partner agrees to its name and logo being shown | Partners decide how their names and logos are used |
 | 9 | Approve the security steps in [document 09](09-security-architecture.md) | One person can publish without a review today |
+| 10 | Approve the Humanitarian Expeditions page, including its standards and its wording on Liberia | The page makes public commitments on child safety, health and money |
+| 11 | Ask a qualified health professional to check the mental health and nutrition wording | Poor advice could cause harm |
 
 ## 10. Known gaps
 
-These problems are open. DEF-02, 03, 04, 09, 10 and 11 were fixed on 2026-12-31. Details are on the Defects sheet of the [testing matrix](05-testing-matrix.xlsx).
+These problems are open. DEF-02, 03, 04, 09, 10 and 11 were fixed on 2026-12-31, and DEF-01 on 2027-01-01. Details are on the Defects sheet of the [testing matrix](05-testing-matrix.xlsx).
 
 | ID | Severity | Problem | Suggested fix |
 |-----|-------|---------------------------------------|---------------------------------------|
-| DEF-01 | Medium | Logo link: the spoken name does not contain the visible words "Bountiful STEM Educational Foundation" in the order shown, so voice control may not match it. | Remove the aria-label, or make it begin with the visible text. |
 | DEF-05 | Low | 12 pages use the same general description. The two news list pages share another. | Add a description to each file. |
 | DEF-06 | Low | The phone menu does not open without JavaScript. | Show the menu when JavaScript is off. |
 | DEF-07 | Medium | No sitemap or robots file. | Add both before the move to the domain. |
@@ -133,7 +136,7 @@ These problems are open. DEF-02, 03, 04, 09, 10 and 11 were fixed on 2026-12-31.
 | DEF-12 | Low | The Dreamers Wish logo is cropped, and the Goethe-Institut logo appears to be. | Supply full logo files. |
 | DEF-13 | Medium | The main address still shows the first WordPress copy. The approved version is under /new/. | Approve the new version, then publish it at the main address. |
 | DEF-14 | Low | A page at /Authors.html is published but no page links to it. | Decide whether to keep, link or remove it. |
-| DEF-15 | Low | 2 of 43 pages send more than 500 KB on a sharp phone screen: Home 758 KB and Photo Gallery 738 KB. Before the 2027-01-01 photo fix it was 9 pages, and Home sent 1,563 KB. | Accept these two photo-heavy pages, or show fewer photos on them. |
+| DEF-15 | Low | 2 of 44 pages send more than 500 KB on a sharp phone screen: Home 758 KB and Photo Gallery 738 KB. Before the 2027-01-01 photo fix it was 9 pages, and Home sent 1,563 KB. | Accept these two photo-heavy pages, or show fewer photos on them. |
 | DEF-16 | Medium | Anyone with Write access can publish straight to main. Dependabot security updates and secret scanning are off. | Follow Part 5 of the setup guide, then turn on both alerts under Settings, Advanced Security. |
 | DEF-17 | Low | VEX Robotics, Ghana Ministry of Education and Utah Valley Refugees show as a name, because no official logo file was available. | Get each logo and its permission from the partner, then add it. |
 

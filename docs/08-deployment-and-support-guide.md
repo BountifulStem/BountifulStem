@@ -135,7 +135,7 @@ The last audit found 8 high-severity findings in build tools. These tools run on
    npm audit fix
    ```
 
-3. Build, and check that about 61 pages are created.
+3. Build, and check that about 62 pages are created.
 4. Check Home, a story, a program, Events and Donate.
 5. Merge after review. Do not use `npm audit fix --force` without a developer, because it can install versions that break the build.
 

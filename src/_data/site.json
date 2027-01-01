@@ -35,7 +35,8 @@
       { "title": "Provo City District", "url": "/provo-city-district/" },
       { "title": "Africa", "url": "/africa/", "heading": true },
       { "title": "Ghana", "url": "/ghana/" },
-      { "title": "Mozambique – Beira", "url": "/mozambique-beira/" }
+      { "title": "Mozambique – Beira", "url": "/mozambique-beira/" },
+      { "title": "Humanitarian Expeditions", "url": "/humanitarian-expeditions/" }
     ]},
     { "title": "News & Stories", "url": "/news-stories/" },
     { "title": "Events", "url": "/events/" },

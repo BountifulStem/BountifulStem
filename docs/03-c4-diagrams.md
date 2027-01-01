@@ -43,6 +43,7 @@ What happens inside a build.
 | Site settings | `src/_data/site.json` | Menu, contacts, social links, partners and documents |
 | Photo gallery | `src/_data/gallery.json`, `src/photo-gallery.njk` | Groups, photos and descriptions. The viewer is in `site.js` |
 | Partners | `_includes/partials/partner-logos.njk` | Shows a logo, or the name when there is no logo |
+| Expeditions | `src/humanitarian-expeditions.njk` | Planned trips. Uses the shared form with its own question and email subject |
 | Redirects | `src/_data/redirects.json` | Old WordPress addresses |
 | Layouts and partials | `src/_includes` | Shared page shapes and parts |
 
