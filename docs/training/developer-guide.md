@@ -20,7 +20,7 @@ Version 1.1, 2027-01-01. For developers who know HTML, CSS, JavaScript and Git.
 | Script | One small file, no framework or bundler |
 | Photos | `eleventy-img` transform: WebP plus the original format, widths 400, 640, 800, 1200 and 1920 |
 | Fonts | Inter and Roboto Slab, served from the site |
-| Output | 64 HTML files in `_site/`, about 40 MB, mostly resized photos |
+| Output | 65 HTML files in `_site/`, about 40 MB, mostly resized photos |
 | Tests | No automated tests in the repository. The testing matrix records checks |
 | Backend | None |
 

@@ -16,7 +16,8 @@ Read from the public DNS on 2027-01-01. Nothing was changed.
 | Email | Microsoft 365 |
 | Website | `198.54.125.244`, a server named `business39-3.web-hosting.com`. This looks like Namecheap shared hosting. Confirm it in the Namecheap account |
 | DNSSEC | Off |
-| Registrar | Not confirmed. Look for the domain in the Namecheap account, or use [ICANN Lookup](https://lookup.icann.org/) |
+| Registrar | Namecheap, from the public .org registry |
+| Expires | 2027-03-04. Renew it, or confirm that automatic renewal is on, before the move |
 
 ## Cloudflare or Namecheap
 
@@ -28,7 +29,7 @@ Read from the public DNS on 2027-01-01. Nothing was changed.
 | Old addresses and security headers | Ready and tested | Would need a new `.htaccess` file |
 | DNS and email | DNS moves to Cloudflare, so every mail record must be copied | No DNS change if the website stays on the same server |
 
-If Namecheap is the registrar, keep the domain registered there. Only its nameservers change, in Phase 4. To do that in Namecheap, open **Domain List**, **Manage**, **Nameservers**, and choose **Custom DNS**.
+Keep the domain registered at Namecheap. Only its nameservers change, in Phase 4. To do that in Namecheap, open **Domain List**, **Manage**, **Nameservers**, and choose **Custom DNS**.
 
 Namecheap hosting is the fallback if the board does not want to touch the DNS. It replaces WordPress in the same place, so a tested backup is needed first.
 
@@ -126,7 +127,7 @@ Button names may differ slightly, because Cloudflare updates its dashboard often
 
 6. Do **not** set `PATH_PREFIX`. That is only for the GitHub Pages subfolder.
 7. Select **Save and Deploy**.
-8. Watch the build log. It should list 68 written files: 64 pages, the sitemap, the robots file and the two Cloudflare files.
+8. Watch the build log. It should list 69 written files: 65 pages, the sitemap, the robots file and the two Cloudflare files.
 
 The project name must match `name` in `cloudflare.config.ts`, or builds fail.
 

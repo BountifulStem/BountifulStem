@@ -2,6 +2,7 @@
 name: "Kristine Ouzts"
 photo: "/images/2026/10/Kristine-Outzts.png"
 order: 1
+linkedin: "https://www.linkedin.com/in/kristine-ouzts-7996029/"
 permalink: "/kristine-ouzts/"
 description: "Kristine Ouzts brings experience in banking and as business faculty to Bountiful STEM, with a focus on programs that help young people build careers."
 ---

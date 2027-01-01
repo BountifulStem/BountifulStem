@@ -2,6 +2,7 @@
 name: "Eric Decker"
 photo: "/images/2026/10/Eric-Decker.png"
 order: 5
+linkedin: "https://www.linkedin.com/in/ericraydecker/"
 permalink: "/eric-decker/"
 description: "Eric Decker is Director of Information Technology at Navajo Transitional Energy Company and has over 30 years of technology experience. Read the full biography."
 ---

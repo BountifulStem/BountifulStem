@@ -2,6 +2,7 @@
 name: "Barbara Harrington"
 photo: "/images/2026/10/Barbara-Harrington.png"
 order: 7
+linkedin: "https://www.linkedin.com/in/barbaraharrington/"
 permalink: "/barbara-harrington/"
 description: "Barbara Harrington is an award-winning chemist, coach, and advocate for girls and women in STEM, and a member of the VEX Robotics STEM Hall of Fame."
 ---
