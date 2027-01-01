@@ -19,7 +19,8 @@ Most content is plain Markdown. You can edit files directly on github.com and th
 | Leadership bios | `src/leadership/*.md` (`order` sets position on the Leadership page) |
 | Events | `src/event/*.md` |
 | Legal pages | `src/legal/*.md` |
-| Navigation, contact info, social links, partner logos, Resource Center PDFs | `src/_data/site.json` |
+| Navigation, contact info, social links, partners, Resource Center PDFs | `src/_data/site.json` |
+| Photo gallery | `src/_data/gallery.json` |
 | Old URLs that redirect to new ones | `src/_data/redirects.json` |
 | Designed pages (home, about, partners, etc.) | `src/*.njk` |
 | Styles | `src/assets/css/site.css` |

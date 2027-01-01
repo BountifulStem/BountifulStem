@@ -1,6 +1,6 @@
 # Training guide: Marketing and social media team
 
-Version 1.0, 2026-12-31. No coding experience needed.
+Version 1.1, 2027-01-01. No coding experience needed.
 
 **After this training you can:** choose the right link, prepare a campaign, keep the brand consistent, share safely, and ask for website changes in a way that gets them done quickly.
 
@@ -14,6 +14,7 @@ Social posts get attention. The website gives the full story and a place to act.
 | Partnerships | `/partners/` | Send a proposal |
 | Program awareness | The program page, such as `/ghana/` | Read, then donate |
 | Results | A story in News & Stories | Read and share |
+| Showing our work | `/photo-gallery/`, or one group such as `/photo-gallery/#girl-powered` | Look, then visit the program |
 | Attendance | The event page | Register, if a link is given |
 | Trust | `/governance-transparency/` or `/resource-center/` | Check documents |
 
@@ -69,6 +70,7 @@ These are the values used on the site today. They are not a full brand guide.
 | Instagram | bountiful_stem_foundation |
 | X | FoundationBse |
 | YouTube | Channel linked in the site footer |
+| LinkedIn | company/bountiful-stem-educational-foundation |
 
 If an account name changes, ask the webmaster to update `site.json` the same day.
 
@@ -82,6 +84,19 @@ If an account name changes, ask the webmaster to update `site.json` the same day
 6. Turn off location details for posts about children.
 7. If someone withdraws permission, remove the photo from posts and ask the webmaster to remove it from the site **the same day**. GitHub's history may still hold it, so tell the webmaster it is a consent matter.
 8. Credit photographers and partners as agreed.
+
+## Gallery photos and partner logos
+
+**Gallery.** Send the blogger a photo, a one-sentence description, the group it belongs in, and confirmation that permission is recorded. A photo on the website is not automatically cleared for an advert. Check what the permission covers.
+
+**Partner logos.** Logos for the REC Foundation, Ghana Education Service, Provo City School District and Timpanogos Elementary School were taken from their own websites on 2027-01-01. **Each partner still needs to agree to the use.** VEX Robotics, Ghana Ministry of Education and Utah Valley Refugees show by name, because no logo file was available. Full versions of the Goethe-Institut and Dreamers Wish logos are also needed. For each partner:
+
+1. Ask your contact for agreement in writing to show the name and logo.
+2. Ask for the official file, as SVG or a PNG at least 400 pixels wide, with a clear background, and for the logo rules.
+3. Keep the agreement in the foundation's private files.
+4. Send the logo to the webmaster.
+
+Do not stretch, crop or recolor a logo, and do not copy one from a web search. Government emblems can have extra rules, so ask first.
 
 ## Campaign steps
 
@@ -121,6 +136,7 @@ If an account name changes, ask the webmaster to update `site.json` the same day
 | Facebook | Two or three short sentences, two to four photos, link |
 | Instagram | Strong photo first, short caption. Links in captions do not open, so use the profile link |
 | X | One fact, one photo, link |
+| LinkedIn | Result first, then the partners involved, then the link. Good for partners, sponsors and volunteers |
 | YouTube | Clear title, link to the website in the first lines of the description |
 
 Write a photo description on each network. Capitalize each word in hashtags, such as `#GirlsInStem`, so screen readers say them correctly.

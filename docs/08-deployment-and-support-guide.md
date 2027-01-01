@@ -1,6 +1,6 @@
 # Deployment, technical and support guide
 
-Version 1.0, 2026-12-31. For the webmaster and whoever provides technical support.
+Version 1.1, 2027-01-01. For the webmaster and whoever provides technical support.
 
 This guide explains how publishing works, how to keep the site healthy, and what to do when something breaks.
 
@@ -98,6 +98,8 @@ Open the red run in **Actions**, open the failed step, and read the first line t
 | Page has no styling | Did the last run change the address prefix? | Check `PATH_PREFIX` in the publishing steps |
 | Photo is missing | File name, capitals and folder | Correct the path |
 | Photos are not in a grid | An empty line is needed between photos | Add the empty line |
+| A gallery photo opens on its own page, not in the viewer | JavaScript is off, or `site.js` did not load | Reload. Check the browser's error list |
+| A partner shows as a name, not a logo | `site.json` has no `logo` for it | Add the approved logo file |
 | Event is in the wrong list | The list is made when the site is built | Run the workflow again |
 | Donation form is blank | Another browser, with blockers off | Donorbox status and campaign, then the `donorbox` address in `site.json` |
 | Form messages do not arrive | Spam folder, then an activation email from FormSubmit | Send a test. Check `formAction` in `site.json` |
@@ -133,7 +135,7 @@ The last audit found 8 high-severity findings in build tools. These tools run on
    npm audit fix
    ```
 
-3. Build, and check that about 60 pages are created.
+3. Build, and check that about 61 pages are created.
 4. Check Home, a story, a program, Events and Donate.
 5. Merge after review. Do not use `npm audit fix --force` without a developer, because it can install versions that break the build.
 
@@ -155,6 +157,8 @@ git clone --mirror https://github.com/BountifulStem/bountifulstem.git
 ```
 
 ## 7. Security
+
+The full picture is in the [security architecture](09-security-architecture.md). The daily rules are:
 
 - Every person uses their own account with two-factor authentication.
 - Keep at least two administrators on GitHub, Donorbox, Cloudflare and the domain registrar.

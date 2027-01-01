@@ -1,6 +1,6 @@
 # Training guide: Webmaster
 
-Version 1.0, 2026-12-31. Comfortable with web tools. No programming needed for most tasks.
+Version 1.1, 2027-01-01. Comfortable with web tools. No programming needed for most tasks.
 
 **After this training you can:** review and publish changes, update site-wide settings, manage redirects, look after outside services and handle problems.
 
@@ -25,7 +25,8 @@ Version 1.0, 2026-12-31. Comfortable with web tools. No programming needed for m
 | A program page | `src/programs/` |
 | A biography | `src/leadership/` |
 | A policy | `src/legal/` |
-| Menu, phone, email, address, social links, partner logos, documents | `src/_data/site.json` |
+| Menu, phone, email, address, social links, partners, documents | `src/_data/site.json` |
+| Photo gallery | `src/_data/gallery.json` |
 | Old addresses | `src/_data/redirects.json` |
 | Home, About, Donate, Partners, Contact and other designed pages | `src/*.njk` |
 | Colors and spacing | `src/assets/css/site.css`, with a developer |
@@ -92,7 +93,31 @@ The header is nearly full on small laptops. After any change to the top-level me
 
 5. After publishing, open it in a private window.
 
-**Add a partner logo:** put a full, uncropped logo in `src/images/`, then add `name` and `logo` under `partners`. Get the partner's agreement first.
+**Add a partner:** get the partner's agreement first. Without a logo, add only the name:
+
+```json
+{ "name": "Partner Name" },
+```
+
+**Add a partner's logo:** upload the full, uncropped file to `src/images/`, then add `logo` to that partner:
+
+```json
+{ "name": "Partner Name", "logo": "/images/2027/01/partner-name.png" },
+```
+
+The logo replaces the name on Home and Partners. If the logo has no words in it, such as a school mascot, add `"showName": true` to show the name as well. The `name` is still read aloud by screen readers, so keep it correct. To remove a partner, delete its line, and check the sentence that lists partners in `src/partners.njk`.
+
+**Change a social link:** edit its `url` under `socials`. Press the icon after publishing to check it.
+
+**Change the gallery:** see "Adding photos to the gallery" in the [blogger guide](blogger-guide.md).
+
+**Remove a photo on request, the same day:**
+
+1. Search the repository for the photo's file name. It may be used on several pages.
+2. Remove it from `gallery.json` and every other page.
+3. Delete the image file, and any copy of it with another name.
+4. Publish, then check the pages.
+5. Tell the board contact. Older versions stay in GitHub's history, and removing those needs a developer.
 
 **Check your work:** a mistake in this file stops the build. The live site is not harmed.
 
@@ -201,6 +226,7 @@ Times are estimates. The full list is in the [support guide](../08-deployment-an
 - [ ] I reviewed and published a change
 - [ ] I edited `site.json` without breaking the build
 - [ ] I added a redirect and tested it
+- [ ] I added a gallery photo and a partner name on a test branch
 - [ ] I read a failed run and found the cause
 - [ ] I reverted a change
 - [ ] I tested a form from start to finish

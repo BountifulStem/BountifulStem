@@ -1,6 +1,6 @@
 # Training guide: Future developers
 
-Version 1.0, 2026-12-31. For developers who know HTML, CSS, JavaScript and Git.
+Version 1.1, 2027-01-01. For developers who know HTML, CSS, JavaScript and Git.
 
 **After this guide you can:** run the project, find your way around, add pages and features in the existing style, and release safely.
 
@@ -20,7 +20,7 @@ Version 1.0, 2026-12-31. For developers who know HTML, CSS, JavaScript and Git.
 | Script | One small file, no framework or bundler |
 | Photos | `eleventy-img` transform: WebP plus the original format, widths 480, 800, 1200 and 1920 |
 | Fonts | Inter and Roboto Slab, served from the site |
-| Output | About 60 HTML files in `_site/`, about 40 MB, mostly resized photos |
+| Output | 61 HTML files in `_site/`, about 40 MB, mostly resized photos |
 | Tests | No automated tests in the repository. The testing matrix records checks |
 | Backend | None |
 
@@ -30,7 +30,8 @@ Version 1.0, 2026-12-31. For developers who know HTML, CSS, JavaScript and Git.
 eleventy.config.js        Plugins, collections, filters, photo grid
 src/
   *.njk                   Designed pages
-  _data/site.json         Menu, contacts, services, logos, documents
+  _data/site.json         Menu, contacts, services, partners, documents
+  _data/gallery.json      Photo gallery groups and photos
   _data/redirects.json    Old address to new address
   _data/build.js          Build-time values such as the year
   _includes/layouts/      base, page, post, program, event, bio
@@ -103,6 +104,15 @@ The hero partial prints the only `h1`. Add the page to `site.json` if it belongs
 - Use `eleventy:widths` for fixed small images, as the header logo does.
 - Main hero photo: `loading="eager"` and `fetchpriority="high"`. Leave other photos lazy.
 
+### Work with the gallery and partners
+
+- `photo-gallery.njk` loops over `gallery.json`. Each photo is a link to the original file, so it works without JavaScript.
+- `site.js` adds one `<dialog>` to the page and opens photos in it. It uses the browser's own focus handling, Escape key and top layer. Arrow keys and the buttons move within one group.
+- Thumbnails use `eleventy:widths="200,400,600,800"`. The `sizes` value is set a little low on phones on purpose, to save data.
+- Descriptions are written to the page with `textContent`, never `innerHTML`.
+- `partner-logos.njk` shows an `<img>` when a partner has `logo`, and `.logo-name` text when it does not. `showName` shows both, and leaves the image description empty so the name is not read twice.
+- To add a social network, add it under `socials` and create `partials/icon-NAME.njk`. Use `currentColor` so hover colors work.
+
 ### Change styles
 
 Use the existing variables at the top of `site.css`. Do not add near-duplicate colors.
@@ -150,7 +160,7 @@ The full menu appears at 1201 pixels. The header is tight there, and the Donate 
 
 ### Performance
 
-- [ ] Less than 500 KB of our own files for each page on a phone. The heaviest measured page was 439 KB
+- [ ] Less than 500 KB of our own files for each page on a phone. Nine pages are above this now, and Home is the heaviest at 1,530 KB (DEF-15)
 - [ ] No new font files or libraries without a reason
 - [ ] Outside embeds load late or after a click
 
@@ -159,6 +169,7 @@ The full menu appears at 1201 pixels. The header is tight there, and the Donate 
 - [ ] No secrets, donor data or private details. The repository is public
 - [ ] Links that open a new tab use `rel="noopener"`
 - [ ] A new outside service needs board approval and a policy update
+- [ ] You have read the [security architecture](../09-security-architecture.md)
 
 ## Check a change
 
@@ -197,11 +208,11 @@ find _site -name '*.html' | wc -l
 
 ## Suggested improvements, in order
 
-1. Fix DEF-01, DEF-02 and DEF-06, which are small accessibility changes.
+1. Fix DEF-01 and DEF-06, which are small accessibility changes.
 2. Add the pull request build check from the setup guide.
 3. Add `sitemap.xml` and `robots.txt` (DEF-07).
 4. Give pages their own descriptions (DEF-05).
-5. Update packages (DEF-08).
+5. Update packages (DEF-08), and reduce photo sizes on phones (DEF-15).
 6. Add an automated link and accessibility check to the build.
 7. Schedule a regular rebuild for events.
 8. Consider an editing screen if editors find GitHub difficult. It adds a login system to maintain.

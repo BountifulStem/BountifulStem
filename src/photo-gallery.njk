@@ -1,0 +1,34 @@
+---
+layout: base.njk
+title: Photo Gallery
+permalink: /photo-gallery/
+description: Photos from Bountiful STEM robotics competitions, Girl Powered workshops, teacher training, computer donations, and programs in Ghana, Mozambique, and Utah.
+---
+{% set heroEyebrow = "About Us" %}
+{% set heroTitle = "Photo gallery" %}
+{% set heroText = "Students and teachers at work in our classrooms, workshops, and competitions." %}
+{% include "partials/page-hero.njk" %}
+
+<section class="section section-tight">
+  <div class="container">
+    <nav aria-label="Photo groups">
+      <ul class="gallery-jump">
+        {%- for g in gallery %}
+        <li><a href="#{{ g.id }}">{{ g.title }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+    {%- for g in gallery %}
+    <section class="gallery-group" id="{{ g.id }}" aria-labelledby="{{ g.id }}-title">
+      <h2 id="{{ g.id }}-title">{{ g.title }}</h2>
+      <p>{{ g.text }} <a href="{{ g.link.url }}">{{ g.link.title }}</a></p>
+      <ul class="gallery gallery-links" data-gallery>
+        {%- for p in g.photos %}
+        <li><a href="{{ p.src }}"><img src="{{ p.src }}" alt="{{ p.alt }}" loading="lazy" sizes="(min-width: 1200px) 380px, 33vw" eleventy:widths="200,400,600,800"></a></li>
+        {%- endfor %}
+      </ul>
+    </section>
+    {%- endfor %}
+    <p class="gallery-note">Are you in one of these photos and would like it removed? Email <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+  </div>
+</section>

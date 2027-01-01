@@ -1,6 +1,6 @@
 # Bountiful STEM website documentation
 
-Version 1.0, 2026-12-31. Start with the guide for your role.
+Version 1.1, 2027-01-01. Start with the guide for your role.
 
 | If you are | Read first | Then |
 |-----------------------------|---------------------|----------------------------------------|
@@ -8,7 +8,7 @@ Version 1.0, 2026-12-31. Start with the guide for your role.
 | Webmaster | [Setup guide](06-setup-guide.md) | [Webmaster guide](training/webmaster-guide.md), [Support guide](08-deployment-and-support-guide.md) |
 | Blogger | [Blogger guide](training/blogger-guide.md) | |
 | Marketing or social media | [Marketing guide](training/marketing-social-media-guide.md) | [Blogger guide](training/blogger-guide.md) |
-| Developer | [Setup guide](06-setup-guide.md) | [Developer guide](training/developer-guide.md), [C4 diagrams](03-c4-diagrams.md) |
+| Developer | [Setup guide](06-setup-guide.md) | [Developer guide](training/developer-guide.md), [C4 diagrams](03-c4-diagrams.md), [Security architecture](09-security-architecture.md) |
 | Moving the site to Cloudflare | [Cloudflare guide](07-cloudflare-deployment-guide.md) | "Cloudflare move" sheet in the [testing matrix](05-testing-matrix.xlsx) |
 
 ## All documents
@@ -23,6 +23,7 @@ Version 1.0, 2026-12-31. Start with the guide for your role.
 | [06 Setup guide](06-setup-guide.md) | Accounts, tools and running the site | [Word](word/06-setup-guide.docx) |
 | [07 Cloudflare deployment guide](07-cloudflare-deployment-guide.md) | Moving hosting and the domain | [Word](word/07-cloudflare-deployment-guide.docx) |
 | [08 Deployment and support guide](08-deployment-and-support-guide.md) | Publishing, care, problems and recovery | [Word](word/08-deployment-and-support-guide.docx) |
+| [09 Security architecture](09-security-architecture.md) | What is protected, how, and what to improve | [Word](word/09-security-architecture.docx) |
 | [Webmaster guide](training/webmaster-guide.md) | Training | [Word](word/webmaster-guide.docx) |
 | [Developer guide](training/developer-guide.md) | Training | [Word](word/developer-guide.docx) |
 | [Board guide](training/board-guide.md) | Training | [Word](word/board-guide.docx) |
@@ -30,6 +31,14 @@ Version 1.0, 2026-12-31. Start with the guide for your role.
 | [Blogger guide](training/blogger-guide.md) | Training | [Word](word/blogger-guide.docx) |
 
 Editable diagram files are in [images/diagrams](images/diagrams), and ready-to-copy Cloudflare settings are in [cloudflare-files](cloudflare-files).
+
+## What changed in version 1.1
+
+- LinkedIn added to the footer.
+- New Photo Gallery page, with 39 photos already published on the site.
+- More partners on Home and Partners. Four new logos came from the partners' own websites. Three partners show by name until a logo is supplied.
+- New security architecture document, two new user flows and a gallery wireframe.
+- Testing matrix: 25 more tests, a Security sheet, and updated problem list. The page weight result in version 1.0 was too low and is corrected.
 
 ## Keeping this up to date
 

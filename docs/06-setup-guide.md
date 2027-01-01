@@ -1,6 +1,6 @@
 # Setup guide
 
-Version 1.0, 2026-12-31. For the webmaster and developers.
+Version 1.1, 2027-01-01. For the webmaster and developers.
 
 This guide sets up everything needed to edit, preview and publish the website. Editors who only add stories can stop after Part 2.
 
@@ -97,7 +97,7 @@ Open [http://localhost:8080](http://localhost:8080). Pages refresh when you save
 npm run build
 ```
 
-The finished site goes into `_site/`. Expect about 60 HTML files. Do not edit `_site/` and do not commit it. Each build creates it again.
+The finished site goes into `_site/`. Expect about 61 HTML files. Do not edit `_site/` and do not commit it. Each build creates it again.
 
 ### 3.5 Make your first change
 
@@ -138,7 +138,8 @@ The finished site goes into `_site/`. Expect about 60 HTML files. Do not edit `_
 | `src/leadership/` | Biographies |
 | `src/legal/` | Policies |
 | `src/*.njk` | Designed pages such as Home and Donate |
-| `src/_data/site.json` | Menu, contact details, social links, partner logos and documents |
+| `src/_data/site.json` | Menu, contact details, social links, partners and documents |
+| `src/_data/gallery.json` | Photo gallery groups, photos and descriptions |
 | `src/_data/redirects.json` | Old addresses |
 | `src/_includes/` | Shared layouts and parts |
 | `src/assets/` | Styles, script and fonts |

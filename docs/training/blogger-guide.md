@@ -1,8 +1,8 @@
 # Training guide: Blogger
 
-Version 1.0, 2026-12-31. No coding experience needed. Allow about an hour for your first story, and less after that.
+Version 1.1, 2027-01-01. No coding experience needed. Allow about an hour for your first story, and less after that.
 
-**After this training you can:** prepare a story, upload photos, publish through a review, correct a mistake and add an event.
+**After this training you can:** prepare a story, upload photos, publish through a review, correct a mistake, add an event and add photos to the gallery.
 
 **You need:** a GitHub account with Write access, and two-factor authentication. See Part 1 of the [setup guide](../06-setup-guide.md).
 
@@ -166,6 +166,25 @@ What will happen, who it is for, and how to register.
 - Use the 24-hour clock and the local time of the event. State the time zone in the text if people join from elsewhere.
 - The event shows as upcoming until the site is rebuilt after it ends. Ask the webmaster to run a rebuild.
 
+## Adding photos to the gallery
+
+The Photo Gallery page is filled from one file, `src/_data/gallery.json`. Each group has a title, a sentence, a link and a list of photos.
+
+1. Check permission for everyone in the photo. Prefer group and activity photos to close-ups of one child.
+2. Upload the photo as in Lesson 2. If it is already on the site, use that file.
+3. Open `src/_data/gallery.json` on the same branch and select the pencil.
+4. In the right group, add a line under `"photos": [`:
+
+```json
+{ "src": "/images/2027/01/team-photo-1.jpg", "alt": "Students test a robot on a practice field" },
+```
+
+5. Keep the comma after every line except the last one in the group.
+6. Ask for a review as in Lesson 4. After it is published, press the photo and check that the viewer opens it.
+
+- The `alt` text is also shown under the large photo, so visitors read it. Do not put a child's name in it.
+- To remove a photo, delete its line. If someone withdrew permission, tell the webmaster, because the photo may be used on other pages too.
+
 ## Common mistakes
 
 | What you see | Cause | Fix |
@@ -173,6 +192,7 @@ What will happen, who it is for, and how to register.
 | Red mark, "ENOENT" and a photo name | The photo name or folder is wrong | Compare every letter, including capitals and `.jpg` or `.jpeg` |
 | Red mark, "front matter" or "YAML" | Missing quotes or `---` in the form | Compare with the template |
 | Red mark, "DuplicatePermalink" | Another page has the same address | Change `permalink` |
+| Red mark after a gallery change, "JSON" | A comma or quotation mark is missing or extra | Compare with the lines around it |
 | Photos stacked, not in a grid | No empty line between them | Add one |
 | Empty space on the story card | No cover photo | Fill in `image` |
 | Story is not first in the list | Its date is older than others | Check the `date` |
