@@ -8,7 +8,7 @@ description: "Damoah Manu is Financial Advisor to Bountiful STEM, providing guid
 
 ### Professional Background
 
-Damoah Manu is an experienced accounting and finance professional with expertise in financial management, reporting, resource management, and organizational accountability. His professional background includes serving as a senior accountant with The Church of Jesus Christ of Latter-day Saints in Ghana.
+Damoah Manu is an experienced accounting and finance professional with expertise in financial management, reporting, resource management, and organizational accountability. His professional background includes serving as a senior accountant in Ghana.
 
 As Financial Advisor to the Bountiful STEM Educational Foundation, Damoah provides guidance on financial stewardship, budgeting, financial accountability, and operational sustainability. He also serves as a local and regional advisor, bringing valuable knowledge of Ghana’s socioeconomic environment, institutional landscape, and development opportunities across Africa.
 
