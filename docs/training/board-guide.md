@@ -12,7 +12,7 @@ Version 1.1, 2027-01-01. No technical knowledge needed. Reading time is about 15
 | Where to see it | [bountifulstem.github.io/BountifulStem/new/](https://bountifulstem.github.io/BountifulStem/new/) |
 | Main domain | bountifulstem.org has not been moved to the new site |
 | Hosting | GitHub Pages now. A move to Cloudflare is proposed, not started |
-| Testing | 131 tests planned. 77 passed, 4 found a problem and 50 have not been run |
+| Testing | 133 tests planned. 78 passed, 4 found a problem and 51 have not been run |
 | Not tested | A real donation, real form delivery, and most real phones and browsers |
 
 **New since the last version:** a LinkedIn link, a photo gallery, more partners, a page for expeditions, a page for curriculum and research, and a [security architecture](../09-security-architecture.md) document.

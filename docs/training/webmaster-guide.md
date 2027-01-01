@@ -57,7 +57,7 @@ Version 1.1, 2027-01-01. Comfortable with web tools. No programming needed for m
 7. Open **Actions** and wait for the green tick.
 8. Check the live page on a phone and a computer. Then delete the branch.
 
-GitHub does not test a pull request before the merge today. The setup guide, Part 5, shows how to add that check.
+GitHub builds the site for every pull request. Merge only when **Build website** shows a green tick. If it shows a red cross, open **Details** to see which file to correct. The check does not read wording or test links, so a person must still review.
 
 ## Lesson 3: Change site settings
 

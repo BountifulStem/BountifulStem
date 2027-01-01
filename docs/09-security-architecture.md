@@ -62,6 +62,7 @@ Outside services have their own privacy terms and may set cookies. The web host 
 | Form spam trap | Stops simple spam programs | Present. Not tested against real spam |
 | Limited publishing rights | The publish job can read the source and write only to Pages | Yes |
 | Fixed package versions | Each build uses the same tools | Yes |
+| Every pull request is built before the merge | Finds a mistake that stops the build. It has read-only access and publishes nothing | In a test copy |
 | Failed builds do not publish | A mistake cannot take the site down | Yes |
 | Full history | Any change can be traced and undone | Yes |
 

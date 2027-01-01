@@ -129,7 +129,7 @@ Priority: **Must** is needed for the site to do its job. **Should** is important
 
 ## 10. Known gaps
 
-These problems are open. DEF-02, 03, 04, 09, 10 and 11 were fixed on 2026-12-31, and DEF-01, 05, 06, 07, 08, 18, 20 and 21 on 2027-01-01. Details are on the Defects sheet of the [testing matrix](05-testing-matrix.xlsx).
+These problems are open. DEF-02, 03, 04, 09, 10 and 11 were fixed on 2026-12-31, and DEF-01, 05, 06, 07, 08, 18, 20, 21 and 23 on 2027-01-01. Details are on the Defects sheet of the [testing matrix](05-testing-matrix.xlsx).
 
 | ID | Severity | Problem | Suggested fix |
 |-----|-------|---------------------------------------|---------------------------------------|
