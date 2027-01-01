@@ -3,6 +3,7 @@ name: "Seth Ogoe Ayim"
 photo: "/images/2026/10/Seth-Ogoe-Ayim.png"
 order: 3
 permalink: "/seth-ogoe-ayim/"
+description: "Seth Ogoe Ayim is Co-founder and Executive Director of Bountiful STEM Educational Foundation, with research focused on STEM curriculum and teacher training."
 ---
 
 ### Professional Background

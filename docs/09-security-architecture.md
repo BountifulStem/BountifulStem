@@ -73,11 +73,11 @@ The photo viewer adds no outside code. It shows descriptions as plain text, so t
 | 2 | Dependabot security updates, secret scanning and push protection are off (DEF-16) | In GitHub, open **Settings**, then **Advanced Security**, and turn them on | GitHub administrator | High |
 | 3 | Two-factor sign-in has not been confirmed for every account | Each owner confirms it in writing | Board | High |
 | 4 | Permission for gallery photos has not been confirmed | Match all 39 photos to a record | Photo permission owner | High |
-| 5 | 8 high-severity findings in build tools (DEF-08) | Run `npm audit fix` on a branch and test | Developer | Medium |
+| 5 | Build tools need regular updates. The last 8 high-severity findings were cleared on 2027-01-01 (DEF-08) | Run `npm audit` every three months, and `npm audit fix` on a branch | Developer | Low |
 | 6 | No security headers | They are ready in `cloudflare-files`. GitHub Pages cannot send them | Developer, with the Cloudflare move | Medium |
 | 7 | No content security policy | Start in report-only mode after the move | Developer | Low |
 
-The findings in number 5 are in tools used to build the site. They are not sent to visitors.
+The tools in number 5 build the site. They are not sent to visitors.
 
 ### Starting point for a content security policy
 

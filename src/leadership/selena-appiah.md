@@ -3,6 +3,7 @@ name: "Selina Appiah"
 photo: "/images/2026/10/Selena-Appiah.png"
 order: 2
 permalink: "/selena-appiah/"
+description: "Selina Appiah is Co-founder and Operations Manager of Bountiful STEM, coordinating computer donations, teacher training, and robotics competitions in Ghana."
 ---
 
 ### Professional Background

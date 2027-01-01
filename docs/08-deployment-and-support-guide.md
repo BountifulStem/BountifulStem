@@ -17,7 +17,7 @@ This guide explains how publishing works, how to keep the site healthy, and what
 
 | Technology | Version |
 |---------------------|---------------------------------------------------------------------|
-| Eleventy | 3.x (3.1.8 when this was written) |
+| Eleventy | 3.x (3.2.0 when this was written) |
 | Eleventy Image | 7.x |
 | Node.js | 22 in publishing. Use 22.19 or newer on your computer |
 | Hosting | GitHub Pages. Cloudflare is proposed |
@@ -121,7 +121,7 @@ The timings are suggestions. Adjust them to the time your team has.
 
 ### Updating packages
 
-The last audit found 8 high-severity findings in build tools. These tools run only while the site is being built, and are not sent to visitors. They should still be updated. In a trial copy on 2026-12-31, the steps below cleared all 8 and still built 60 pages. That update has not been applied to the site.
+On 2027-01-01 the steps below cleared 8 high-severity findings, and the built site was the same, file for file. New findings appear over time, so repeat this every three months. These tools run only while the site is being built, and are not sent to visitors. The first WordPress copy is built from the `original` tag with its own older packages, which this does not update. Those go away when that copy is retired.
 
 1. Create a branch and run:
 

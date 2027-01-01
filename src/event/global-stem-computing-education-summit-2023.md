@@ -7,6 +7,7 @@ venue: "Pentecost University"
 country: "Ghana"
 image: "/images/2025/07/Eve-2.jpeg"
 permalink: "/event/global-stem-computing-education-summit-2023/"
+description: "A three-day summit at Pentecost University in Accra, Ghana, in August 2023, bringing educators and leaders together to improve STEM and computing education."
 ---
 
 Bountiful Technologies Ltd, in collaboration with Pentecost University, hosted the Ghana 2023 Global STEM & Computing Education Summit at the Pentecost University campus in Accra, Ghana.

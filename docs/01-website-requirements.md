@@ -126,19 +126,18 @@ Priority: **Must** is needed for the site to do its job. **Should** is important
 
 ## 10. Known gaps
 
-These problems are open. DEF-02, 03, 04, 09, 10 and 11 were fixed on 2026-12-31, and DEF-01 and DEF-07 on 2027-01-01. Details are on the Defects sheet of the [testing matrix](05-testing-matrix.xlsx).
+These problems are open. DEF-02, 03, 04, 09, 10 and 11 were fixed on 2026-12-31, and DEF-01, 05, 07 and 08 on 2027-01-01. Details are on the Defects sheet of the [testing matrix](05-testing-matrix.xlsx).
 
 | ID | Severity | Problem | Suggested fix |
 |-----|-------|---------------------------------------|---------------------------------------|
-| DEF-05 | Low | 12 pages use the same general description. The two news list pages share another. | Add a description to each file. |
 | DEF-06 | Low | The phone menu does not open without JavaScript. | Show the menu when JavaScript is off. |
-| DEF-08 | Medium | npm audit reports 8 high-severity findings in build tools. | Run npm audit fix on a branch. In a trial copy this cleared all 8 and still built 60 pages. |
 | DEF-12 | Low | The Dreamers Wish logo is cropped, and the Goethe-Institut logo appears to be. | Supply full logo files. |
 | DEF-13 | Medium | The main address still shows the first WordPress copy. The approved version is under /new/. | Approve the new version, then publish it at the main address. |
 | DEF-14 | Low | A page at /Authors.html is published but no page links to it. | Decide whether to keep, link or remove it. |
 | DEF-15 | Low | 2 of 44 pages send more than 500 KB on a sharp phone screen: Home 758 KB and Photo Gallery 738 KB. Before the 2027-01-01 photo fix it was 9 pages, and Home sent 1,563 KB. | Accept these two photo-heavy pages, or show fewer photos on them. |
 | DEF-16 | Medium | Anyone with Write access can publish straight to main. Dependabot security updates and secret scanning are off. | Follow Part 5 of the setup guide, then turn on both alerts under Settings, Advanced Security. |
 | DEF-17 | Low | VEX Robotics, Ghana Ministry of Education and Utah Valley Refugees show as a name, because no official logo file was available. | Get each logo and its permission from the partner, then add it. |
+| DEF-19 | Medium | The expeditions page says Liberia would be a new country. Seth Ogoe Ayim’s biography says they lead international projects in Ghana and Liberia. | Ask the executive director which is right, then correct the other page. |
 
 ## 11. Sign-off
 

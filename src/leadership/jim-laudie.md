@@ -3,6 +3,7 @@ name: "Jim Laudie"
 photo: "/images/2026/10/Jim-Laudie.png"
 order: 6
 permalink: "/jim-laudie/"
+description: "Jim Laudie is Bountiful STEM’s Director of Donors and External Relationships, securing resources and building international partnerships for the foundation."
 ---
 
 ### Professional Background
