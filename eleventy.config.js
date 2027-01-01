@@ -31,6 +31,8 @@ export default function (eleventyConfig) {
 
   const fmt = (d, opts) => new Date(typeof d === "string" ? d.replace(" ", "T") + (d.length <= 10 ? "T00:00:00Z" : "Z") : d)
     .toLocaleString("en-US", { timeZone: "UTC", ...opts });
+  eleventyConfig.addFilter("sitemapPages", (pages) =>
+    pages.filter((p) => p.url && p.url.endsWith("/")).sort((a, b) => a.url.localeCompare(b.url)));
   eleventyConfig.addFilter("navActive", (item, url) => item.url === url || (item.children || []).some((c) => c.url === url));
   eleventyConfig.addFilter("head", (arr, n) => (arr || []).slice(0, n));
   eleventyConfig.addFilter("readableDate", (d) => fmt(d, { year: "numeric", month: "long", day: "numeric" }));

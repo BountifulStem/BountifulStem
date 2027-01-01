@@ -132,7 +132,7 @@ Button names may differ slightly, because Cloudflare updates its dashboard often
 
 6. Do **not** set `PATH_PREFIX`. That is only for the GitHub Pages subfolder.
 7. Select **Save and Deploy**.
-8. Watch the build log. It should list 64 written files, because the two Cloudflare files are added to the 62 pages.
+8. Watch the build log. It should list 66 written files: 62 pages, the sitemap, the robots file and the two Cloudflare files.
 
 The project name must match `name` in `cloudflare.config.ts`, or builds fail.
 
@@ -228,12 +228,13 @@ Choose a time when two people are available.
 
 1. Send a real message through the Contact form. FormSubmit may ask for activation again at the new address.
 2. Confirm that the Donorbox form loads. A real test gift needs board approval.
-3. Watch the site and the mailbox for a few days.
-4. Stop GitHub Pages publishing: open **Actions**, **Deploy to GitHub Pages**, the three-dot menu, **Disable workflow**. Then open **Settings**, **Pages** and unpublish the site.
-5. Update the "Hosting and domain" part of the root `README.md`.
-6. Turn DNSSEC on again in Cloudflare, and add the DS record it gives you at the registrar.
-7. Keep WordPress for the period the board agrees, then cancel it. **Check first that it does not also provide the domain or email.**
-8. Record the owners, renewal dates and sign-in locations privately.
+3. Open `https://bountifulstem.org/robots.txt` and `https://bountifulstem.org/sitemap.xml`. Then add the site to Google Search Console and submit the sitemap address.
+4. Watch the site and the mailbox for a few days.
+5. Stop GitHub Pages publishing: open **Actions**, **Deploy to GitHub Pages**, the three-dot menu, **Disable workflow**. Then open **Settings**, **Pages** and unpublish the site.
+6. Update the "Hosting and domain" part of the root `README.md`.
+7. Turn DNSSEC on again in Cloudflare, and add the DS record it gives you at the registrar.
+8. Keep WordPress for the period the board agrees, then cancel it. **Check first that it does not also provide the domain or email.**
+9. Record the owners, renewal dates and sign-in locations privately.
 
 ## How to undo the move
 

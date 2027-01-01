@@ -206,18 +206,18 @@ find _site -name '*.html' | wc -l
 | `/Authors.html` | It breaks the usual address style and is not in the menu |
 | Region pages list programs by hand | Adding a program file does not update `/africa/` or `/united-states/` |
 | Header logo name | The link is named by its visible words. Do not add an `aria-label` to it |
+| Sitemap | New pages are added automatically. To leave one out, set `eleventyExcludeFromCollections: true` in that page |
 | Shared form | `formTitle`, `formSubject`, `formPrompt` and `formNote` change its wording. Set them just before the include |
 
 ## Suggested improvements, in order
 
 1. Fix DEF-06, a small accessibility change.
 2. Add the pull request build check from the setup guide.
-3. Add `sitemap.xml` and `robots.txt` (DEF-07).
-4. Give pages their own descriptions (DEF-05).
-5. Update packages (DEF-08).
-6. Add an automated link and accessibility check to the build.
-7. Schedule a regular rebuild for events.
-8. Consider an editing screen if editors find GitHub difficult. It adds a login system to maintain.
+3. Give pages their own descriptions (DEF-05).
+4. Update packages (DEF-08).
+5. Add an automated link and accessibility check to the build.
+6. Schedule a regular rebuild for events.
+7. Consider an editing screen if editors find GitHub difficult. It adds a login system to maintain.
 
 ## First week plan
 

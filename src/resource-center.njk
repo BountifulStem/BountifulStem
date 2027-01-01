@@ -2,11 +2,11 @@
 layout: base.njk
 title: Resource Center
 permalink: /resource-center/
-description: Reports and documents from Bountiful STEM Educational Foundation.
+description: Learning tools, reports, and documents from Bountiful STEM Educational Foundation.
 ---
 {% set heroEyebrow = "Resource Center" %}
-{% set heroTitle = "Reports & documents" %}
-{% set heroText = "Our tax-exempt status, program reports, and other resources." %}
+{% set heroTitle = "Learning tools, reports & documents" %}
+{% set heroText = "RoboPath for young coders, our program reports, and our tax-exempt status." %}
 {% include "partials/page-hero.njk" %}
 <section class="section">
   <div class="container container-wide">
@@ -14,9 +14,9 @@ description: Reports and documents from Bountiful STEM Educational Foundation.
     <div class="resource">
       <div class="resource-head">
         <div><h3>{{ r.title }}</h3><p>{{ r.summary }}</p></div>
-        <a class="btn btn-outline" href="https://drive.google.com/file/d/{{ r.driveId }}/view" rel="noopener" target="_blank">Open PDF</a>
+        <a class="btn btn-outline" href="{{ r.url or 'https://drive.google.com/file/d/' + r.driveId + '/view' }}" rel="noopener" target="_blank">{{ r.button or "Open PDF" }}</a>
       </div>
-      <iframe src="https://drive.google.com/file/d/{{ r.driveId }}/preview" title="{{ r.title }}" loading="lazy" allow="autoplay"></iframe>
+      {% if r.driveId %}<iframe src="https://drive.google.com/file/d/{{ r.driveId }}/preview" title="{{ r.title }}" loading="lazy" allow="autoplay"></iframe>{% endif %}
     </div>
     {%- endfor %}
   </div>

@@ -49,14 +49,14 @@ Priority: **Must** is needed for the site to do its job. **Should** is important
 | FR-08 | **Events.** Events are split into upcoming and past, each with a page showing date, time and venue. | A future event shows as upcoming after a build. A past one shows as past. | Must | Existing |
 | FR-09 | **Donations.** Visitors can donate through the Donorbox form on the Donate and Home pages. | Form loads. A test gift gives a confirmation and a receipt. | Must | Existing |
 | FR-10 | **Forms.** Visitors can send a general message or a partnership proposal. | Required fields are checked. The email reaches info@bountifulstem.org. A thank-you message shows. | Must | Existing |
-| FR-11 | **Resources.** The Resource Center shows PDF documents stored in Google Drive. | Both documents open for someone who is not signed in to Google. | Should | Existing |
+| FR-11 | **Resources.** The Resource Center links to RoboPath and shows PDF documents stored in Google Drive. | RoboPath opens. Both documents open for someone who is not signed in to Google. | Should | Existing |
 | FR-12 | **Media.** Videos load only after the visitor presses play. | No YouTube request before the click. | Should | Existing |
 | FR-13 | **Old addresses.** Known addresses from the WordPress site lead to the matching new page. | All 16 listed redirects reach a working page. | Must | Existing |
 | FR-14 | **Errors.** A wrong address shows a helpful page with a 404 status. | Page shown with status 404 and a way back. | Must | Existing |
 | FR-15 | **Policies.** Cookie, donation and terms pages are published and linked from every page. | Three pages open from the footer. | Must | Existing |
 | FR-16 | **Content editing.** A trained non-developer can add a story, photo or event without changing code. | A new content file builds into a correct page and appears in lists. | Must | Existing |
 | FR-17 | **Publishing.** An approved change to main is built and published automatically. A failed build leaves the current site in place. | Publish run succeeds. A broken file stops the build. | Must | Existing |
-| FR-18 | **Search.** The site gives search engines a sitemap and a robots file. | /sitemap.xml and /robots.txt return the right content. | Should | Proposed |
+| FR-18 | **Search.** The site gives search engines a sitemap and a robots file. | /sitemap.xml and /robots.txt return the right content. | Should | New |
 | FR-19 | **Measurement.** The foundation can see visits and popular pages with a privacy-respecting tool. | Reports show visits. The cookie policy matches the tool used. | Could | Proposed |
 | FR-20 | **Photo gallery.** Visitors can browse approved photos in groups and open each one larger. A trained non-developer can add a photo without changing code. | Gallery opens from the menu and footer. The viewer works by mouse, touch and keyboard. Photos still open without JavaScript. | Should | New |
 | FR-21 | **Partners.** Partners are shown by official logo, or by name until an approved logo is supplied. | Every partner in site.json shows on Home and Partners. No logo is cropped. | Should | New |
@@ -95,6 +95,7 @@ Priority: **Must** is needed for the site to do its job. **Should** is important
 | Donorbox | Donations | The donation form does not load. The rest of the site works |
 | FormSubmit | Contact and partnership forms | Messages are not delivered. Visitors can still email or call |
 | Google Drive | Resource Center PDFs | Documents do not show |
+| RoboPath | Learning site linked from the Resource Center | The link does not open. The site is not affected |
 | YouTube | Video | The video does not play |
 | Facebook, Instagram, X, YouTube and LinkedIn | Social links in the footer | The link does not open. The site is not affected |
 | Domain and DNS provider | bountifulstem.org and its email | The domain and email can both stop |
@@ -125,13 +126,12 @@ Priority: **Must** is needed for the site to do its job. **Should** is important
 
 ## 10. Known gaps
 
-These problems are open. DEF-02, 03, 04, 09, 10 and 11 were fixed on 2026-12-31, and DEF-01 on 2027-01-01. Details are on the Defects sheet of the [testing matrix](05-testing-matrix.xlsx).
+These problems are open. DEF-02, 03, 04, 09, 10 and 11 were fixed on 2026-12-31, and DEF-01 and DEF-07 on 2027-01-01. Details are on the Defects sheet of the [testing matrix](05-testing-matrix.xlsx).
 
 | ID | Severity | Problem | Suggested fix |
 |-----|-------|---------------------------------------|---------------------------------------|
 | DEF-05 | Low | 12 pages use the same general description. The two news list pages share another. | Add a description to each file. |
 | DEF-06 | Low | The phone menu does not open without JavaScript. | Show the menu when JavaScript is off. |
-| DEF-07 | Medium | No sitemap or robots file. | Add both before the move to the domain. |
 | DEF-08 | Medium | npm audit reports 8 high-severity findings in build tools. | Run npm audit fix on a branch. In a trial copy this cleared all 8 and still built 60 pages. |
 | DEF-12 | Low | The Dreamers Wish logo is cropped, and the Goethe-Institut logo appears to be. | Supply full logo files. |
 | DEF-13 | Medium | The main address still shows the first WordPress copy. The approved version is under /new/. | Approve the new version, then publish it at the main address. |
