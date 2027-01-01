@@ -11,7 +11,8 @@ export default function (eleventyConfig) {
   // original format, with width/height set. Templates can override `sizes`.
   eleventyConfig.addPlugin(eleventyImageTransformPlugin, {
     formats: ["webp", "auto"],
-    widths: [480, 800, 1200, 1920],
+    widths: [400, 640, 800, 1200, 1920],
+    sharpWebpOptions: { quality: 70 },
     failOnError: true,
     htmlOptions: {
       imgAttributes: { loading: "lazy", decoding: "async", sizes: "(min-width: 900px) 50vw, 100vw" },
@@ -47,6 +48,14 @@ export default function (eleventyConfig) {
       tokens[idx].attrSet("decoding", "async");
       return img(tokens, idx, opts, env, self);
     };
+  });
+
+  // Very sharp phone screens (3x) would otherwise download photos far larger than
+  // anyone can see. Ask for 60% of the width there, which is still close to 2x sharp.
+  eleventyConfig.addTransform("phone-photo-sizes", function (content) {
+    if (!(this.page.outputPath || "").endsWith(".html")) return content;
+    return content.replace(/ sizes="([^"]*?)(\d+)vw"/g, (_, before, vw) =>
+      ` sizes="(max-width: 760px) and (min-resolution: 2.5dppx) ${Math.round(vw * 0.6)}vw, ${before}${vw}vw"`);
   });
 
   // Turn runs of 2+ image-only paragraphs in article bodies into a photo grid.

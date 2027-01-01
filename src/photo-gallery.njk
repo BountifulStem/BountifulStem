@@ -24,7 +24,7 @@ description: Photos from Bountiful STEM robotics competitions, Girl Powered work
       <p>{{ g.text }} <a href="{{ g.link.url }}">{{ g.link.title }}</a></p>
       <ul class="gallery gallery-links" data-gallery>
         {%- for p in g.photos %}
-        <li><a href="{{ p.src }}"><img src="{{ p.src }}" alt="{{ p.alt }}" loading="lazy" sizes="(min-width: 1200px) 380px, 33vw" eleventy:widths="200,400,600,800"></a></li>
+        <li><a href="{{ p.src }}"><img src="{{ p.src }}" alt="{{ p.alt }}" loading="lazy" sizes="(min-width: 1200px) 380px, (min-width: 761px) 33vw, 50vw"></a></li>
         {%- endfor %}
       </ul>
     </section>
