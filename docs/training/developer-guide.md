@@ -18,7 +18,7 @@ Version 1.1, 2027-01-01. For developers who know HTML, CSS, JavaScript and Git.
 | Generator | Eleventy 3, ES modules, Nunjucks templates and Markdown |
 | Styles | One hand-written CSS file, no framework or preprocessor |
 | Script | One small file, no framework or bundler |
-| Photos | `eleventy-img` transform: WebP plus the original format, widths 480, 800, 1200 and 1920 |
+| Photos | `eleventy-img` transform: WebP plus the original format, widths 400, 640, 800, 1200 and 1920 |
 | Fonts | Inter and Roboto Slab, served from the site |
 | Output | 61 HTML files in `_site/`, about 40 MB, mostly resized photos |
 | Tests | No automated tests in the repository. The testing matrix records checks |
@@ -100,7 +100,9 @@ The hero partial prints the only `h1`. Add the page to `site.json` if it belongs
 ### Work with photos
 
 - Use absolute paths such as `/images/2027/01/a.jpg`. `failOnError` stops the build when a photo is missing.
-- Set `sizes` on images that are not about half the screen on a computer.
+- Set `sizes` on images that are not about half the screen on a computer. Give the true width, such as `(min-width: 761px) 33vw, 50vw` for a grid with two columns on phones.
+- The `phone-photo-sizes` step in `eleventy.config.js` then asks for smaller files on very sharp phone screens. You do not need to adjust for that yourself.
+- `sizes` also sets the displayed width of an image whose CSS width is `auto`, such as a partner logo. Compare before and after when you change it.
 - Use `eleventy:widths` for fixed small images, as the header logo does.
 - Main hero photo: `loading="eager"` and `fetchpriority="high"`. Leave other photos lazy.
 
@@ -108,7 +110,6 @@ The hero partial prints the only `h1`. Add the page to `site.json` if it belongs
 
 - `photo-gallery.njk` loops over `gallery.json`. Each photo is a link to the original file, so it works without JavaScript.
 - `site.js` adds one `<dialog>` to the page and opens photos in it. It uses the browser's own focus handling, Escape key and top layer. Arrow keys and the buttons move within one group.
-- Thumbnails use `eleventy:widths="200,400,600,800"`. The `sizes` value is set a little low on phones on purpose, to save data.
 - Descriptions are written to the page with `textContent`, never `innerHTML`.
 - `partner-logos.njk` shows an `<img>` when a partner has `logo`, and `.logo-name` text when it does not. `showName` shows both, and leaves the image description empty so the name is not read twice.
 - To add a social network, add it under `socials` and create `partials/icon-NAME.njk`. Use `currentColor` so hover colors work.
@@ -160,7 +161,7 @@ The full menu appears at 1201 pixels. The header is tight there, and the Donate 
 
 ### Performance
 
-- [ ] Less than 500 KB of our own files for each page on a phone. Nine pages are above this now, and Home is the heaviest at 1,530 KB (DEF-15)
+- [ ] Less than 500 KB of our own files for each page on a phone. Home (758 KB) and Photo Gallery (738 KB) are above this (DEF-15)
 - [ ] No new font files or libraries without a reason
 - [ ] Outside embeds load late or after a click
 
@@ -212,7 +213,7 @@ find _site -name '*.html' | wc -l
 2. Add the pull request build check from the setup guide.
 3. Add `sitemap.xml` and `robots.txt` (DEF-07).
 4. Give pages their own descriptions (DEF-05).
-5. Update packages (DEF-08), and reduce photo sizes on phones (DEF-15).
+5. Update packages (DEF-08).
 6. Add an automated link and accessibility check to the build.
 7. Schedule a regular rebuild for events.
 8. Consider an editing screen if editors find GitHub difficult. It adds a login system to maintain.
