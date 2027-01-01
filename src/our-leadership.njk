@@ -13,6 +13,7 @@ description: Meet the board and leadership team of Bountiful STEM Educational Fo
   <h2 class="sr-only">Leadership team</h2>
   <div class="container team-grid">
     {%- for person in collections.leadership %}
+    <div class="team-member">
     {%- if person.url %}
     <a class="team-card" href="{{ person.url }}">
       <img src="{{ person.data.photo }}" alt="Portrait of {{ person.data.name }}" loading="lazy" width="384" height="388">
@@ -25,6 +26,10 @@ description: Meet the board and leadership team of Bountiful STEM Educational Fo
       <h3>{{ person.data.name }}</h3>
     </div>
     {%- endif %}
+    {%- if person.data.linkedin %}
+    <a class="linkedin-link" href="{{ person.data.linkedin }}" target="_blank" rel="noopener">{% include "partials/icon-linkedin.njk" %} <span>{{ person.data.name }} on LinkedIn</span></a>
+    {%- endif %}
+    </div>
     {%- endfor %}
   </div>
 </section>

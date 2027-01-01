@@ -334,6 +334,11 @@ p { margin: 0 0 1.1em; }
 a.team-card:hover img { transform: translateY(-4px); }
 .team-card h3 { font-size: 1.12rem; margin: 16px 0 2px; }
 .team-card span { font-size: .88rem; color: var(--blue); font-weight: 600; }
+.team-member { text-align: center; }
+.team-member .team-card { display: block; }
+.linkedin-link { display: inline-flex; align-items: center; justify-content: center; gap: .45em; min-height: 32px; margin-top: 8px; font-size: .88rem; font-weight: 600; color: var(--blue); text-align: left; }
+.linkedin-link svg { flex-shrink: 0; }
+.bio-photo .linkedin-link { display: flex; margin-top: 18px; font-size: 1rem; }
 .bio-layout { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: clamp(32px, 5vw, 64px); align-items: start; }
 .bio-photo img { border-radius: var(--radius); box-shadow: var(--shadow); width: 100%; }
 @media (max-width: 760px) { .bio-layout { grid-template-columns: 1fr; } .bio-photo { max-width: 260px; } }
