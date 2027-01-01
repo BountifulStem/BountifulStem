@@ -129,7 +129,7 @@ Priority: **Must** is needed for the site to do its job. **Should** is important
 
 ## 10. Known gaps
 
-These problems are open. DEF-02, 03, 04, 09, 10 and 11 were fixed on 2026-12-31, and DEF-01, 05, 06, 07, 08, 18, 20, 21 and 23 on 2027-01-01. Details are on the Defects sheet of the [testing matrix](05-testing-matrix.xlsx).
+These problems are open. DEF-02, 03, 04, 09, 10 and 11 were fixed on 2026-12-31, and DEF-01, 05, 06, 07, 08, 18, 19, 20, 21 and 23 on 2027-01-01. Details are on the Defects sheet of the [testing matrix](05-testing-matrix.xlsx).
 
 | ID | Severity | Problem | Suggested fix |
 |-----|-------|---------------------------------------|---------------------------------------|
@@ -139,7 +139,6 @@ These problems are open. DEF-02, 03, 04, 09, 10 and 11 were fixed on 2026-12-31,
 | DEF-15 | Low | 2 of 46 pages send more than 500 KB on a sharp phone screen: Home 765 KB and Photo Gallery 738 KB. Before the 2027-01-01 photo fix it was 9 pages, and Home sent 1,563 KB. | Accept these two photo-heavy pages, or show fewer photos on them. |
 | DEF-16 | Medium | Anyone with Write access can publish straight to main. Dependabot security updates and secret scanning are off. | Follow Part 5 of the setup guide, then turn on both alerts under Settings, Advanced Security. |
 | DEF-17 | Low | VEX Robotics, Ghana Ministry of Education and Utah Valley Refugees show as a name, because no official logo file was available. | Get each logo and its permission from the partner, then add it. |
-| DEF-19 | Medium | The expeditions page says Liberia would be a new country. Seth Ogoe Ayim’s biography says they lead international projects in Ghana and Liberia. | Ask the executive director which is right, then correct the other page. |
 | DEF-22 | Low | Citations on publication pages use bountifulstem.org addresses. They will not open until the new site is on that domain. | Move the domain before sharing citations, or share the temporary address for now. |
 
 ## 11. Sign-off

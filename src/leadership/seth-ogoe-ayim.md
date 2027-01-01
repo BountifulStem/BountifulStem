@@ -8,7 +8,7 @@ description: "Seth Ogoe Ayim is Co-founder and Executive Director of Bountiful S
 
 ### Professional Background
 
-Seth Ogoe Ayim is the Co-founder and Executive Director of Bountiful STEM Educational Foundation and Co-founder of Bountiful Technologies Ltd. He is a Ph.D. candidate in Measurement and Evaluation at Brigham Young University’s McKay School of Education, where he serves as a graduate research and teaching assistant. His research focuses on STEM curriculum development and teacher professional development in emerging economies. A certified Project Management Professional (PMP) with more than a decade of leadership experience, he leads the foundation’s field operations and international projects in Ghana and Liberia.
+Seth Ogoe Ayim is the Co-founder and Executive Director of Bountiful STEM Educational Foundation and Co-founder of Bountiful Technologies Ltd. He is a Ph.D. candidate in Measurement and Evaluation at Brigham Young University’s McKay School of Education, where he serves as a graduate research and teaching assistant. His research focuses on STEM curriculum development and teacher professional development in emerging economies. A certified Project Management Professional (PMP) with more than a decade of leadership experience, he leads the foundation’s field operations and international projects in Ghana.
 
 ### Passion for Bountiful STEM
 

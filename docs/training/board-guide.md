@@ -12,7 +12,7 @@ Version 1.1, 2027-01-01. No technical knowledge needed. Reading time is about 15
 | Where to see it | [bountifulstem.github.io/BountifulStem/new/](https://bountifulstem.github.io/BountifulStem/new/) |
 | Main domain | bountifulstem.org has not been moved to the new site |
 | Hosting | GitHub Pages now. A move to Cloudflare is proposed, not started |
-| Testing | 133 tests planned. 78 passed, 4 found a problem and 51 have not been run |
+| Testing | 133 tests planned. 79 passed, 4 found a problem and 50 have not been run |
 | Not tested | A real donation, real form delivery, and most real phones and browsers |
 
 **New since the last version:** a LinkedIn link, a photo gallery, more partners, a page for expeditions, a page for curriculum and research, and a [security architecture](../09-security-architecture.md) document.
@@ -93,7 +93,6 @@ Comments are public. Send private concerns by email.
 | Every page footer | The phone number was corrected. Has someone called it to check? |
 | Photo Gallery | Is permission recorded for all 39 photos? |
 | Home and Partners | Has each of the 11 partners agreed to its name and logo being shown? |
-| Humanitarian Expeditions and Seth Ogoe Ayim's biography | Has the foundation worked in Liberia before? The two pages disagree |
 | Humanitarian Expeditions | Does the board agree to the plans, the standards and the wording on Liberia? Has a health professional read it? |
 | Every page footer | Is the LinkedIn link the foundation's official page? |
 | Our Leadership | Are names, roles and photos current? One person has no biography page |
