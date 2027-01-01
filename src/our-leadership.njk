@@ -22,7 +22,7 @@ description: Meet the board and leadership team of Bountiful STEM Educational Fo
     </a>
     {%- else %}
     <div class="team-card">
-      <img src="{{ person.data.photo }}" alt="" loading="lazy" width="384" height="388">
+      <img src="{{ person.data.photo }}" alt="{% if "Profile.png" in person.data.photo %}{% else %}Portrait of {{ person.data.name }}{% endif %}" loading="lazy" width="384" height="388">
       <h3>{{ person.data.name }}</h3>
     </div>
     {%- endif %}
